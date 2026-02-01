@@ -19,3 +19,5 @@ results/
 
 # Only allow the zip if it is small (<100MB), otherwise ignore it:
 # neuromentor_model.zip
+
+Datasets/
