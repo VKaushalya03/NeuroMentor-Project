@@ -1,0 +1,21 @@
+# Ignore Node.js dependencies (Too big)
+node_modules/
+dist/
+out/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Virtual Environments
+venv/
+env/
+
+# Ignore Large Model Files (GitHub limit is 100MB)
+edlre_final_model/
+results/
+*.bin
+*.safetensors
+
+# Only allow the zip if it is small (<100MB), otherwise ignore it:
+# neuromentor_model.zip

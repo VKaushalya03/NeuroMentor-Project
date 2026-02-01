@@ -1,0 +1,72 @@
+{
+  "integer_division_trap": {
+    "level_1": "💡 Hint: You are dividing two integers. What happens to the decimal?",
+    "level_2": "⚠️ Error: Integer division (15/100) results in 0, not 0.15.",
+    "level_3": "🛑 Fix: Add '.0' to one of the numbers to perform float division.",
+    "title": "⚠️ Integer Division Trap",
+    "concept": "In C, dividing two integers discards the decimal part completely.",
+    "fix": "Cast one variable to (float) or add .0 to constants.",
+    "bad": "float x = 15 / 100;",
+    "good": "float x = 15.0 / 100.0;"
+  },
+  "assignment_in_condition": {
+    "level_1": "💡 Hint: Check the operator inside your 'if' statement.",
+    "level_2": "⚠️ Error: You are assigning (=) instead of comparing (==).",
+    "level_3": "🛑 Fix: Change '=' to '==' for comparison.",
+    "title": "⚠️ Assignment vs Equality",
+    "concept": "Using single '=' inside 'if' assigns a value, which is usually true.",
+    "fix": "Use '==' for comparison.",
+    "bad": "if (x = 5) { ... }",
+    "good": "if (x == 5) { ... }"
+  },
+  "scanf_missing_ampersand": {
+    "level_1": "💡 Hint: Scanf needs to know the memory address.",
+    "level_2": "⚠️ Error: You missed the '&' symbol in scanf.",
+    "level_3": "🛑 Fix: Add '&' before the variable name.",
+    "title": "⚠️ Missing & in Scanf",
+    "concept": "Scanf requires a pointer to the variable location.",
+    "fix": "Add '&' operator.",
+    "bad": "scanf(\"%d\", val);",
+    "good": "scanf(\"%d\", &val);"
+  },
+  "array_out_of_bounds": {
+    "level_1": "💡 Hint: Check your array index.",
+    "level_2": "⚠️ Error: You are accessing memory outside the array.",
+    "level_3": "🛑 Fix: Array indexes start at 0 and end at size-1.",
+    "title": "⚠️ Array Out of Bounds",
+    "concept": "Accessing invalid indexes causes garbage values or crashes.",
+    "fix": "Ensure index < size.",
+    "bad": "int a[3]; a[3] = 5;",
+    "good": "int a[3]; a[2] = 5;"
+  },
+  "memory_leak": {
+    "level_1": "💡 Hint: You allocated memory but didn't clean up.",
+    "level_2": "⚠️ Error: Dynamic memory (malloc) must be freed.",
+    "level_3": "🛑 Fix: Add 'free(ptr)' before return.",
+    "title": "⚠️ Memory Leak",
+    "concept": "Memory from malloc stays occupied until you free it.",
+    "fix": "Use free() when done.",
+    "bad": "p = malloc(n); return;",
+    "good": "p = malloc(n); free(p); return;"
+  },
+  "null_pointer_dereference": {
+    "level_1": "💡 Hint: This pointer might be pointing to nothing.",
+    "level_2": "⚠️ Error: You are writing to NULL.",
+    "level_3": "🛑 Fix: Initialize the pointer with a valid address.",
+    "title": "⚠️ Null Pointer Crash",
+    "concept": "Dereferencing NULL causes a Segmentation Fault.",
+    "fix": "Assign valid address before use.",
+    "bad": "int *p = NULL; *p = 5;",
+    "good": "int v; int *p = &v; *p = 5;"
+  },
+  "uninitialized_variable": {
+    "level_1": "💡 Hint: This variable has no value yet.",
+    "level_2": "⚠️ Error: Using uninitialized variable leads to garbage data.",
+    "level_3": "🛑 Fix: Assign a value (e.g., = 0) when declaring.",
+    "title": "⚠️ Uninitialized Variable",
+    "concept": "Variables contain random memory junk until initialized.",
+    "fix": "Initialize on declaration.",
+    "bad": "int x; printf(\"%d\", x);",
+    "good": "int x = 0; printf(\"%d\", x);"
+  }
+}
