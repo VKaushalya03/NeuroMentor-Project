@@ -21,3 +21,6 @@ results/
 # neuromentor_model.zip
 
 Datasets/
+
+# Security: Ignore environment variables
+.env
