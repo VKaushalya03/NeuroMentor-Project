@@ -18,7 +18,11 @@
       {
         "command": "neuromentor.analyze",
         "title": "NeuroMentor: Analyze Code"
-      }
+      },
+      {
+      "command": "neuromentor.login",
+      "title": "NeuroMentor: Login"
+    }
     ],
     "viewsContainers": {
       "activitybar": [

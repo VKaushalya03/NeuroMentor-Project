@@ -18,7 +18,57 @@ export function activate(context: vscode.ExtensionContext) {
         vscode.window.registerWebviewViewProvider("neuromentor.sidebar", provider)
     );
 
+    // --- 🔐 NEW: LOGIN COMMAND 🔐 ---
+    let loginCommand = vscode.commands.registerCommand('neuromentor.login', async () => {
+        
+        // 1. Ask for username
+        const username = await vscode.window.showInputBox({
+            prompt: "Enter your NeuroMentor username",
+            placeHolder: "username"
+        });
+        if (!username) { return; }
+
+        // 2. Ask for password
+        const password = await vscode.window.showInputBox({
+            prompt: "Enter your NeuroMentor password",
+            placeHolder: "password",
+            password: true // Hides the text as they type!
+        });
+        if (!password) { return; }
+
+        try {
+            // 3. Call your Python server on HUGGING FACE to verify
+            const response = await axios.post('https://vishwak03-error-driven-learning-reinforcement-engine.hf.space/login', {
+                username: username,
+                password: password
+            });
+
+            if (response.data.success) {
+                // Save the user securely in VS Code's global state
+                await context.globalState.update('neuro_user', username);
+                vscode.window.showInformationMessage(`✅ Successfully logged in as ${username}!`);
+            } else {
+                vscode.window.showErrorMessage(`❌ Login failed: ${response.data.error}`);
+            }
+        } catch (err) {
+            vscode.window.showErrorMessage("❌ Failed to connect to NeuroMentor server.");
+        }
+    });
+
+    context.subscriptions.push(loginCommand);
+
+
+    // --- 🧠 UPDATED: ANALYZE COMMAND 🧠 ---
     let disposable = vscode.commands.registerCommand('neuromentor.analyze', async () => {
+        
+        // Check if the user is logged in securely from global state
+        const loggedInUser = context.globalState.get<string>('neuro_user');
+        
+        if (!loggedInUser) {
+            vscode.window.showWarningMessage("Please log in to NeuroMentor first! (Run command: 'NeuroMentor: Login')");
+            return;
+        }
+
         const editor = vscode.window.activeTextEditor;
         if (!editor) { return; }
 
@@ -31,10 +81,12 @@ export function activate(context: vscode.ExtensionContext) {
         editor.setDecorations(errorDecorationType, []);
 
         try {
-            console.log("Sending to server...");
-            const response = await axios.post('http://127.0.0.1:8080/predict', {
+            console.log(`Sending to cloud server for user: ${loggedInUser}...`);
+            
+            // Send dynamic user_id to HUGGING FACE backend!
+            const response = await axios.post('https://vishwak03-error-driven-learning-reinforcement-engine.hf.space/predict', {
                 code: code,
-                user_id: "demo_evaluator_01" // Can be tied to actual user auth later
+                user_id: loggedInUser 
             });
 
             const data = response.data;
@@ -92,7 +144,7 @@ class NeuroSidebarProvider implements vscode.WebviewViewProvider {
             this._view.webview.html = `
             <html><body style="color: white; padding: 10px; font-family: sans-serif;">
                 <h3>❌ Connection Failed</h3>
-                <p>Is the Python server running on port 8080?</p>
+                <p>Could not connect to the cloud server.</p>
                 <p style="font-size: 10px; opacity: 0.7;">Check VS Code Debug Console for details.</p>
             </body></html>`;
         }
@@ -113,7 +165,6 @@ class NeuroSidebarProvider implements vscode.WebviewViewProvider {
             </body></html>`;
         }
 
-        // Removed SLIIT button as requested, just pure UI now
         if (!data) {
             return `
             <html><body style="color: white; font-family: var(--vscode-font-family); padding: 20px;">
@@ -127,7 +178,6 @@ class NeuroSidebarProvider implements vscode.WebviewViewProvider {
         const color = isError ? "#F14C4C" : "#4EC9B0";
         const icon = isError ? "⚠️" : "✅";
 
-        // Safely extract hint text even if it's null
         let hintText = (data.recommendation || "")
             .replace(/\*\*(.*?)\*\*/g, '<b>$1</b>')
             .replace(/\n/g, '<br>');
@@ -136,11 +186,9 @@ class NeuroSidebarProvider implements vscode.WebviewViewProvider {
                           hintText.toLowerCase().includes("watch") || 
                           (data.source && data.source.includes("GenAI"));
                           
-        // Safely build the video query only if 'tut' exists
         const videoQuery = tut ? `${tut.title} C programming fix` : 'C programming tutorial';
         const videoUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(videoQuery)}`;
 
-        // Badge for total errors
         const errorBadge = (isError && data.total_errors) 
             ? `<div style="float: right; background: rgba(241, 76, 76, 0.2); color: #F14C4C; padding: 2px 6px; border-radius: 10px; font-size: 10px; font-weight: bold;">
                  ${data.total_errors} Error${data.total_errors > 1 ? 's' : ''} Found
