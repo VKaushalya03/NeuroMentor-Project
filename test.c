@@ -2,6 +2,5 @@
 
 int main()
 {
-    printf("Hello World");
-    return 0;
+    int x = 10 printf("%d", x);
 }

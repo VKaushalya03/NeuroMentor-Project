@@ -1,4 +1,5 @@
 from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
 import torch
@@ -7,6 +8,7 @@ from pymongo import MongoClient
 import os
 import re
 import json
+import hashlib
 import google.generativeai as genai
 from dotenv import load_dotenv
 from datetime import datetime
@@ -25,9 +27,17 @@ if not GENAI_API_KEY or not MONGO_URI:
 genai.configure(api_key=GENAI_API_KEY)
 
 # Change this path if your model is located elsewhere
-MODEL_PATH = r"C:\Users\vishw\Downloads\edlre_final_model"
+MODEL_PATH = "./edlre_final_model"
 
 app = FastAPI()
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],  # Allows all origins (React port 5173)
+    allow_credentials=True,
+    allow_methods=["*"],  # Allows all methods (POST, GET, OPTIONS, etc.)
+    allow_headers=["*"],  # Allows all headers
+)
 
 # --- GLOBAL VARIABLES ---
 model = None
@@ -35,6 +45,7 @@ tokenizer = None
 db_connected = False
 logs_collection = None
 generated_tutorials_collection = None
+users_collection = None
 intervention_db = {}
 labels = {0: 'Syntax Error', 1: 'Semantic Error', 2: 'Logical Error', 3: 'No Error'}
 
@@ -111,7 +122,8 @@ def ask_llm_for_intervention(code_snippet, error_class):
 
 @app.on_event("startup")
 async def startup_event():
-    global model, tokenizer, db_connected, logs_collection, generated_tutorials_collection, intervention_db
+    # ADDED users_collection to global list here:
+    global model, tokenizer, db_connected, logs_collection, generated_tutorials_collection, users_collection, intervention_db
     print("🚀 SERVER STARTING...")
 
     try:
@@ -130,6 +142,7 @@ async def startup_event():
         db = client["neuromentor_db"]
         logs_collection = db["intervention_logs"]
         generated_tutorials_collection = db["generated_tutorials"]
+        users_collection = db["users"] # <--- ADDED THIS NEW COLLECTION
         db_connected = True
         print("2️⃣  MongoDB:       ✅ SUCCESS!")
     except Exception as e:
@@ -148,6 +161,7 @@ async def startup_event():
 class CodeRequest(BaseModel):
     code: str
     user_id: str = "novice_001"
+    cognitive_state: str = "neutral"
 
 def analyze_code_snapshot(code_snippet):
     lines = code_snippet.split('\n')
@@ -167,6 +181,7 @@ def analyze_code_snapshot(code_snippet):
 async def predict_error(request: CodeRequest):
     code = request.code
     user_id = request.user_id
+    state = request.cognitive_state.lower() # 👈 Grab the state from VS Code!
     
     # 1. Rules
     label, tag, error_line = analyze_code_snapshot(code)
@@ -190,15 +205,24 @@ async def predict_error(request: CodeRequest):
         else: label, tag = "No Error", "correct_code"
 
     full_data = None
-    level = 1
-
-    if db_connected:
-        try:
-            prev = logs_collection.count_documents({"user_id": user_id, "error": label})
-            level = min(prev + 1, 3)
-        except: level = 1
+    
+    # ---------------------------------------------------------
+    # 🧠 3. THE COGNITIVE MAPPING ENGINE 🧠
+    # Override scaffolding level based on real-time brain state!
+    # ---------------------------------------------------------
+    if "confused" in state:
+        level = 1  # Level 1: Maximum help, full explanations
+    elif "neutral" in state or "relaxed" in state:
+        level = 2  # Level 2: Standard hint
+    elif "focused" in state or "active_thinking" in state:
+        level = 3  # Level 3: Minimal nudge to keep them in the flow!
+    else:
+        level = 2  # Default fallback
+        
+    print(f"🧠 State: {state} -> Assigned Scaffolding Level: {level}")
     level_key = f"level_{level}"
 
+    # 4. Fetch / Generate Intervention
     if tag in intervention_db and tag != "general_error":
         full_data = intervention_db[tag]
         full_data["error_line"] = error_line
@@ -212,7 +236,6 @@ async def predict_error(request: CodeRequest):
             total_errors = full_data.get("total_errors", 1)
             
             # --- 🛡️ AI SELF-CORRECTION LAYER 🛡️ ---
-            # If Gemini says the code is actually correct, override CodeBERT!
             if total_errors == 0:
                 print("   🛡️ AI Supervisor Override: Code is actually correct!")
                 label = "No Error"
@@ -221,7 +244,7 @@ async def predict_error(request: CodeRequest):
                 source = "NeuroMentor AI Supervisor"
                 confidence = 100.0
             else:
-                source = "NeuroMentor AI (Hybrid GenAI)"
+                source = "NeuroMentor AI "
                 if db_connected:
                     try:
                         generated_tutorials_collection.insert_one({
@@ -242,32 +265,122 @@ async def predict_error(request: CodeRequest):
 
     recommendation = full_data.get(level_key, full_data.get("level_1")) if full_data else ""
 
+    # 5. Log everything to MongoDB
     if db_connected:
         try: 
             logs_collection.insert_one({
                 "user_id": user_id, 
+                "cognitive_state": state,    # 👈 Logging the exact state!
                 "code": code[:100], 
                 "error": label, 
                 "tag": tag, 
                 "source": source, 
-                "level": level,
+                "level": level,              # 👈 Logging the dynamically calculated level!
                 "error_line": error_line,
+                "tutorial": full_data,
                 "timestamp": datetime.now()
             })
         except: pass
 
     print(f"📝 {label} | Tag: {tag} | Line: {error_line} | Total: {total_errors}")
-
+    
+    # 6. Return response to VS Code
     return {
-        "error_type": label, 
-        "confidence": f"{confidence:.2f}%" if isinstance(confidence, float) else confidence, 
+        "error_type": label,
+        "tag": tag,
+        "recommendation": recommendation,
+        "tutorial": full_data if full_data else None,
         "source": source,
-        "recommendation": recommendation, 
-        "tutorial": full_data,
+        "confidence": f"{confidence:.2f}%",
         "error_line": error_line,
         "total_errors": total_errors
     }
+# --- 🔐 AUTHENTICATION & DASHBOARD API 🔐 ---
 
+class UserAuth(BaseModel):
+    username: str
+    password: str
+
+def hash_password(password: str):
+    return hashlib.sha256(password.encode()).hexdigest()
+
+@app.post("/signup")
+async def signup(user: UserAuth):
+    if not db_connected: return {"error": "Database offline"}
+    
+    existing_user = users_collection.find_one({"username": user.username})
+    if existing_user: return {"error": "Username already exists"}
+    
+    new_user = {
+        "username": user.username,
+        "password": hash_password(user.password),
+        "created_at": datetime.now()
+    }
+    users_collection.insert_one(new_user)
+    return {"success": True, "message": "Account created successfully!"}
+
+@app.post("/login")
+async def login(user: UserAuth):
+    if not db_connected: return {"error": "Database offline"}
+    
+    db_user = users_collection.find_one({"username": user.username})
+    if not db_user or db_user["password"] != hash_password(user.password):
+        return {"error": "Invalid username or password"}
+        
+    return {"success": True, "username": user.username}
+
+@app.get("/dashboard/{user_id}")
+async def get_dashboard(user_id: str):
+    if not db_connected: return {"error": "Database offline"}
+    
+    # 1. Total Files Analyzed
+    total_files = logs_collection.count_documents({"user_id": user_id})
+    
+    # 2. Most Frequent Error
+    pipeline = [
+        {"$match": {"user_id": user_id, "error": {"$ne": "No Error"}}},
+        {"$group": {"_id": "$error", "count": {"$sum": 1}}},
+        {"$sort": {"count": -1}},
+        {"$limit": 1}
+    ]
+    frequent_error_cursor = list(logs_collection.aggregate(pipeline))
+    most_frequent = frequent_error_cursor[0]["_id"] if frequent_error_cursor else "None yet"
+    
+    # 3. Recent Logs
+    recent_cursor = logs_collection.find({"user_id": user_id, "error": {"$ne": "No Error"}}).sort("timestamp", -1).limit(10)
+    recent_logs = []
+    
+    for log in recent_cursor:
+        # Gracefully handle timezone differences just in case
+        try:
+            time_diff = datetime.now() - log["timestamp"]
+        except TypeError:
+            time_diff = datetime.now(timezone.utc) - log["timestamp"]
+            
+        minutes_ago = int(time_diff.total_seconds() / 60)
+        time_str = f"{minutes_ago} mins ago" if minutes_ago < 60 else f"{int(minutes_ago/60)} hours ago"
+        
+        recent_logs.append({
+            "id": str(log["_id"]),
+            "error": log["error"],
+            "tag": log["tag"],
+            "level": log.get("level", 1),
+            "cognitive_state": log.get("cognitive_state", "neutral"),
+            "time": time_str,
+            "tutorial": log.get("tutorial", None)
+        })
+        
+    # 4. 🛡️ SAFELY define current_state (Bulletproof fix!)
+    current_state = "Tracking..."
+    if len(recent_logs) > 0:
+        current_state = recent_logs[0]["cognitive_state"]
+        
+    return {
+        "totalFiles": total_files,
+        "mostFrequentError": most_frequent,
+        "cognitiveState": current_state,
+        "recentLogs": recent_logs
+    }
 if __name__ == "__main__":
     import uvicorn
     uvicorn.run(app, host="127.0.0.1", port=8080)
