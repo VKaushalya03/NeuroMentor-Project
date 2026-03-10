@@ -268,7 +268,7 @@ export default function Dashboard() {
         <div className="flex items-center space-x-3">
           <Brain className="text-emerald-400 w-8 h-8" />
           <span className="text-xl font-bold tracking-wider bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent">
-            NeuroMentor Pro
+            NeuroMentor
           </span>
         </div>
         <div className="flex items-center space-x-4">
