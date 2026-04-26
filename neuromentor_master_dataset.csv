@@ -1,0 +1,1602 @@
+code,error_class,error_tag,lab_source
+"if (total = 60) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+if(marks=0; marks<35; marks++) { },Syntax Error,if_for_loop_typo,Master_Generator
+float avg = val / 10;,Logical Error,integer_division_trap,Master_Generator
+int y = 69;,No Error,correct_code,Master_Generator
+float x = 85 / 100;,Logical Error,integer_division_trap,Master_Generator
+return 60,Syntax Error,general_error,Master_Generator
+for(int i=0; i<58; i++) { },No Error,correct_code,Master_Generator
+"if (x == 65) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+float count = 71 / 100.0;,No Error,correct_code,Master_Generator
+int arr[5]; arr[13] = 53;,Semantic Error,array_out_of_bounds,Master_Generator
+"sacnf(""%d"", &width);",Syntax Error,general_error,Master_Generator
+"if (val = 76) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+float z = 81 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (y > 25); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (strcmp(input, ""Data"") == 0) { }",No Error,correct_code,Master_Generator
+void func() { return 25; },Semantic Error,general_error,Master_Generator
+void func() { return 38; },Semantic Error,general_error,Master_Generator
+int arr[5]; arr[18] = 62;,Semantic Error,array_out_of_bounds,Master_Generator
+int arr[5]; arr[13] = 54;,Semantic Error,array_out_of_bounds,Master_Generator
+if (total > 3 && total < 16) { },No Error,correct_code,Master_Generator
+"printf(""Result: %d\n"", score);",No Error,correct_code,Master_Generator
+void func() { return 43; },Semantic Error,general_error,Master_Generator
+"scanf(""%d"", val); printf(""Val: %d"", val);",Syntax Error,scanf_missing_ampersand,Master_Generator
+"printf(""Result: %d\n"", total);",No Error,correct_code,Master_Generator
+if (total > 5 && total < 11) { },No Error,correct_code,Master_Generator
+float score; score += 44.95;,Semantic Error,general_error,Master_Generator
+while(count < 74) { count++; },No Error,correct_code,Master_Generator
+if (3 < x < 15) { },Logical Error,chained_comparison_error,Master_Generator
+if(count=0; count<96; count++) { },Syntax Error,if_for_loop_typo,Master_Generator
+return 84,Syntax Error,general_error,Master_Generator
+float y; y += 57.11;,Semantic Error,general_error,Master_Generator
+void func() { return 31; },Semantic Error,general_error,Master_Generator
+while(marks < 57) { marks++; },No Error,correct_code,Master_Generator
+"if (count > 6 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+int id = 12;,No Error,correct_code,Master_Generator
+"if (strcmp(cmd, ""Exit"") == 0) { }",No Error,correct_code,Master_Generator
+"prinf(""Value: %d"", total);",Syntax Error,syntax_typo,Master_Generator
+float count; count += 32.87;,Semantic Error,general_error,Master_Generator
+if (3 < id < 15) { },Logical Error,chained_comparison_error,Master_Generator
+return 25,Syntax Error,general_error,Master_Generator
+if (width > 5 & width < 10) { },Logical Error,bitwise_operator_error,Master_Generator
+float val = 22 / 100.0;,No Error,correct_code,Master_Generator
+if(y=0; y<85; y++) { },Syntax Error,if_for_loop_typo,Master_Generator
+if (x > 2 && x < 20) { },No Error,correct_code,Master_Generator
+int count; count = count + 26;,Semantic Error,general_error,Master_Generator
+if (val > 2 && val < 15) { },No Error,correct_code,Master_Generator
+float avg = id / n;,Logical Error,integer_division_trap,Master_Generator
+"if (count = 42) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"FILE *f = fopen(""log.txt"", ""w""); fputs(""Text"", f);",Semantic Error,unsafe_file_io,Master_Generator
+int arr[4]; arr[14] = 73;,Semantic Error,array_out_of_bounds,Master_Generator
+return 79,Syntax Error,general_error,Master_Generator
+"if (count > 52 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (score = 20) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+whle(id < 17) { id++; },Syntax Error,general_error,Master_Generator
+if (count > 3 && count < 10) { },No Error,correct_code,Master_Generator
+int arr[5]; arr[14] = 62;,Semantic Error,array_out_of_bounds,Master_Generator
+"if (score == 87) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"if (score > 45 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+const int score = 35; score = 35 + 1;,Semantic Error,general_error,Master_Generator
+void func() { return 97; },Semantic Error,general_error,Master_Generator
+"if (strcmp(user, ""Admin"") == 0) { }",No Error,correct_code,Master_Generator
+whle(score < 10) { score++; },Syntax Error,general_error,Master_Generator
+int count; count = count + 82;,Semantic Error,general_error,Master_Generator
+if (4 < y < 15) { },Logical Error,chained_comparison_error,Master_Generator
+int data[5]; x = data[14];,Semantic Error,array_out_of_bounds,Master_Generator
+whle(z < 88) { z++; },Syntax Error,general_error,Master_Generator
+while(total < 94) { total++; },No Error,correct_code,Master_Generator
+"if (cmd == ""Admin"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+const int count = 6; count = 6 + 1;,Semantic Error,general_error,Master_Generator
+float avg = y / 2;,Logical Error,integer_division_trap,Master_Generator
+int val; val = val + 35;,Semantic Error,general_error,Master_Generator
+float score = 32 / 100.0;,No Error,correct_code,Master_Generator
+"prinf(""Value: %d"", count);",Syntax Error,syntax_typo,Master_Generator
+whle(z < 66) { z++; },Syntax Error,general_error,Master_Generator
+float y = 84 / 100.0;,No Error,correct_code,Master_Generator
+float y; y += 71.09;,Semantic Error,general_error,Master_Generator
+if (3 < z < 15) { },Logical Error,chained_comparison_error,Master_Generator
+const int count = 61; count = 61 + 1;,Semantic Error,general_error,Master_Generator
+if (z > 5 & z < 10) { },Logical Error,bitwise_operator_error,Master_Generator
+"while(val < 10) { printf(""%d"", val); }",Logical Error,infinite_loop_trap,Master_Generator
+whle(width < 25) { width++; },Syntax Error,general_error,Master_Generator
+"if (val = 100) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+float avg = total / n;,Logical Error,integer_division_trap,Master_Generator
+const int total = 41; total = 41 + 1;,Semantic Error,general_error,Master_Generator
+"if (count = 19) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"if (width > 24); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int arr[5]; arr[19] = 100;,Semantic Error,array_out_of_bounds,Master_Generator
+int arr[2]; arr[19] = 84;,Semantic Error,array_out_of_bounds,Master_Generator
+float total; total += 96.87;,Semantic Error,general_error,Master_Generator
+const int width = 7; width = 7 + 1;,Semantic Error,general_error,Master_Generator
+for(int i=0; i<38; i++) { },No Error,correct_code,Master_Generator
+while(width < 6) { width++; },No Error,correct_code,Master_Generator
+int score = 11;,No Error,correct_code,Master_Generator
+if (0 < total < 100) { return; },Logical Error,chained_comparison_error,Master_Generator
+float count = 68 / 100.0;,No Error,correct_code,Master_Generator
+if (4 < width < 14) { },Logical Error,chained_comparison_error,Master_Generator
+while(count < 32) { count++; },No Error,correct_code,Master_Generator
+if (count > 3 && count < 19) { },No Error,correct_code,Master_Generator
+"if (strcmp(name, ""Start"") == 0) { }",No Error,correct_code,Master_Generator
+int arr[2]; arr[18] = 17;,Semantic Error,array_out_of_bounds,Master_Generator
+"if (total > 78 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (x = 20) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"if (z > 43); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+float score; score += 48.25;,Semantic Error,general_error,Master_Generator
+"if (x == 74) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+while(z < 85) { z++; },No Error,correct_code,Master_Generator
+"if (z == 43) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+if(val=0; val<53; val++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int width; width = width + 62;,Semantic Error,general_error,Master_Generator
+whle(width < 89) { width++; },Syntax Error,general_error,Master_Generator
+"if (width > 62 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+int z; z = z + 43;,Semantic Error,general_error,Master_Generator
+float score = 76 / 100.0;,No Error,correct_code,Master_Generator
+int arr[5]; arr[11] = 52;,Semantic Error,array_out_of_bounds,Master_Generator
+"if (x = 95) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"sacnf(""%d"", &count);",Syntax Error,general_error,Master_Generator
+if(x=0; x<4; x++) { },Syntax Error,if_for_loop_typo,Master_Generator
+return 37,Syntax Error,general_error,Master_Generator
+const int z = 98; z = 98 + 1;,Semantic Error,general_error,Master_Generator
+void func() { return 67; },Semantic Error,general_error,Master_Generator
+int arr[4]; arr[10] = 72;,Semantic Error,array_out_of_bounds,Master_Generator
+int y; y = y + 27;,Semantic Error,general_error,Master_Generator
+float width; width += 55.11;,Semantic Error,general_error,Master_Generator
+"if (count = 51) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+const int z = 94; z = 94 + 1;,Semantic Error,general_error,Master_Generator
+whle(count < 20) { count++; },Syntax Error,general_error,Master_Generator
+int arr[4]; arr[12] = 3;,Semantic Error,array_out_of_bounds,Master_Generator
+"if (count == 54) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+while(count < 68) { count++; },No Error,correct_code,Master_Generator
+"if (id == 96) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+int z = 90,Syntax Error,general_error,Master_Generator
+if(score=0; score<93; score++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int width = 27,Syntax Error,general_error,Master_Generator
+"if (x = 28) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int score = 7;,No Error,correct_code,Master_Generator
+void func() { return 40; },Semantic Error,general_error,Master_Generator
+if (val > 4 && val < 13) { },No Error,correct_code,Master_Generator
+while(x < 98) { x++; },No Error,correct_code,Master_Generator
+float avg = y / 4;,Logical Error,integer_division_trap,Master_Generator
+float score = 72 / 100.0;,No Error,correct_code,Master_Generator
+int arr[5]; arr[12] = 45;,Semantic Error,array_out_of_bounds,Master_Generator
+int marks = 69;,No Error,correct_code,Master_Generator
+"if (val = 25) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int arr[5]; arr[12] = 11;,Semantic Error,array_out_of_bounds,Master_Generator
+int val = 75,Syntax Error,general_error,Master_Generator
+int score; score = score + 2;,Semantic Error,general_error,Master_Generator
+int val = 64;,No Error,correct_code,Master_Generator
+"if (val == 33) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"prinf(""Value: %d"", y);",Syntax Error,syntax_typo,Master_Generator
+int arr[4]; arr[17] = 63;,Semantic Error,array_out_of_bounds,Master_Generator
+if(marks=0; marks<80; marks++) { },Syntax Error,if_for_loop_typo,Master_Generator
+if(total=0; total<81; total++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int arr[4]; arr[15] = 7;,Semantic Error,array_out_of_bounds,Master_Generator
+if(id=0; id<30; id++) { },Syntax Error,if_for_loop_typo,Master_Generator
+float avg = width / 4;,Logical Error,integer_division_trap,Master_Generator
+float total = 62 / 100;,Logical Error,integer_division_trap,Master_Generator
+"prinf(""Value: %d"", width);",Syntax Error,syntax_typo,Master_Generator
+void func() { return 11; },Semantic Error,general_error,Master_Generator
+int id = 60,Syntax Error,general_error,Master_Generator
+"if (val == 52) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"prinf(""Value: %d"", marks);",Syntax Error,syntax_typo,Master_Generator
+float x; x += 74.11;,Semantic Error,general_error,Master_Generator
+int total = 90,Syntax Error,general_error,Master_Generator
+void func() { return 6; },Semantic Error,general_error,Master_Generator
+float total = 57 / 100.0;,No Error,correct_code,Master_Generator
+"if (count = 74) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int arr[2]; arr[14] = 27;,Semantic Error,array_out_of_bounds,Master_Generator
+int arr[2]; arr[15] = 51;,Semantic Error,array_out_of_bounds,Master_Generator
+"if (marks > 53 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"scanf(""%d"", x);",Syntax Error,scanf_missing_ampersand,Master_Generator
+"if (score > 80 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+if (3 < total < 10) { },Logical Error,chained_comparison_error,Master_Generator
+"scanf(""%d"", &x);",No Error,correct_code,Master_Generator
+float y; y += 14.45;,Semantic Error,general_error,Master_Generator
+float marks = 64 / 100.0;,No Error,correct_code,Master_Generator
+return 98,Syntax Error,general_error,Master_Generator
+float val = 76 / 100.0;,No Error,correct_code,Master_Generator
+"if (z > 52); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+float avg = marks / 10;,Logical Error,integer_division_trap,Master_Generator
+float x = 58 / 100;,Logical Error,integer_division_trap,Master_Generator
+void func() { return 79; },Semantic Error,general_error,Master_Generator
+for(int i=0; i<95; i++) { },No Error,correct_code,Master_Generator
+"if (z > 68 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+if(z=0; z<82; z++) { },Syntax Error,if_for_loop_typo,Master_Generator
+if (total > 2 && total < 13) { },No Error,correct_code,Master_Generator
+int x = 30,Syntax Error,general_error,Master_Generator
+float marks = 87 / 100.0;,No Error,correct_code,Master_Generator
+if(total=0; total<25; total++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (name == ""Exit"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (id > 19); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"prinf(""Value: %d"", z);",Syntax Error,syntax_typo,Master_Generator
+int x = 27,Syntax Error,general_error,Master_Generator
+if (total > 2 && total < 15) { },No Error,correct_code,Master_Generator
+for(int i=0; i<75; i++) { },No Error,correct_code,Master_Generator
+void func() { return 12; },Semantic Error,general_error,Master_Generator
+int score; score = score + 17;,Semantic Error,general_error,Master_Generator
+"if (fp != NULL) { fprintf(fp, ""Hello""); }",No Error,correct_code,Master_Generator
+int y = 12;,No Error,correct_code,Master_Generator
+"if (x > 26 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+int arr[3]; arr[19] = 64;,Semantic Error,array_out_of_bounds,Master_Generator
+int y = 6,Syntax Error,general_error,Master_Generator
+while(id < 57) { id++; },No Error,correct_code,Master_Generator
+if(val=0; val<98; val++) { },Syntax Error,if_for_loop_typo,Master_Generator
+if (marks > 2 && marks < 12) { },No Error,correct_code,Master_Generator
+"if (z == 38) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+if(count=0; count<98; count++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int arr[2]; arr[16] = 77;,Semantic Error,array_out_of_bounds,Master_Generator
+int marks = 53,Syntax Error,general_error,Master_Generator
+int arr[2]; arr[10] = 69;,Semantic Error,array_out_of_bounds,Master_Generator
+"if (cmd == ""1234"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+int id = 71,Syntax Error,general_error,Master_Generator
+"if (strcmp(input, ""Start"") == 0) { }",No Error,correct_code,Master_Generator
+int data[2]; x = data[11];,Semantic Error,array_out_of_bounds,Master_Generator
+int y; y = y + 31;,Semantic Error,general_error,Master_Generator
+"if (id > 42); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (total > 96 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (strcmp(pass, ""Data"") == 0) { }",No Error,correct_code,Master_Generator
+"if (z > 19); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+whle(id < 49) { id++; },Syntax Error,general_error,Master_Generator
+int val = 19,Syntax Error,general_error,Master_Generator
+whle(z < 15) { z++; },Syntax Error,general_error,Master_Generator
+"if (user == ""Admin"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+for(int i=0; i<6; i++) { },No Error,correct_code,Master_Generator
+for(int i=0; i<17; i++) { },No Error,correct_code,Master_Generator
+int width = 24;,No Error,correct_code,Master_Generator
+const int id = 14; id = 14 + 1;,Semantic Error,general_error,Master_Generator
+int z = 76;,No Error,correct_code,Master_Generator
+"if (z = 17) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+if (4 < id < 10) { },Logical Error,chained_comparison_error,Master_Generator
+while(marks < 92) { marks++; },No Error,correct_code,Master_Generator
+if(marks=0; marks<61; marks++) { },Syntax Error,if_for_loop_typo,Master_Generator
+if (4 < z < 11) { },Logical Error,chained_comparison_error,Master_Generator
+for(int i=0; i<7; i++) { },No Error,correct_code,Master_Generator
+int id; id = id + 34;,Semantic Error,general_error,Master_Generator
+"printf(""Result: %d\n"", x);",No Error,correct_code,Master_Generator
+while(y < 37) { y++; },No Error,correct_code,Master_Generator
+void func() { return 54; },Semantic Error,general_error,Master_Generator
+"if (width = 78) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+float avg = width / 10;,Logical Error,integer_division_trap,Master_Generator
+if (3 < count < 10) { },Logical Error,chained_comparison_error,Master_Generator
+if (val > 2 && val < 10) { },No Error,correct_code,Master_Generator
+float count; count += 32.29;,Semantic Error,general_error,Master_Generator
+"if (y == 100) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"if (val = 36) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int marks = 74,Syntax Error,general_error,Master_Generator
+while(y < 54) { y++; },No Error,correct_code,Master_Generator
+for(int i=0; i<46; i++) { },No Error,correct_code,Master_Generator
+int count = 96;,No Error,correct_code,Master_Generator
+int data[2]; x = data[20];,Semantic Error,array_out_of_bounds,Master_Generator
+float id = 31 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (marks > 65 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+float y = 93 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (strcmp(cmd, ""1234"") == 0) { }",No Error,correct_code,Master_Generator
+if (y > 4 && y < 17) { },No Error,correct_code,Master_Generator
+"if (x == 58) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+float score = 18 / 100;,Logical Error,integer_division_trap,Master_Generator
+if (val > 5 && val < 11) { },No Error,correct_code,Master_Generator
+int x = 90,Syntax Error,general_error,Master_Generator
+int y = 15;,No Error,correct_code,Master_Generator
+whle(x < 76) { x++; },Syntax Error,general_error,Master_Generator
+float width = 44 / 100.0;,No Error,correct_code,Master_Generator
+if(z=0; z<68; z++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int x = 6;,No Error,correct_code,Master_Generator
+int arr[5]; arr[10] = 91;,Semantic Error,array_out_of_bounds,Master_Generator
+"if (id == 27) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+for(int i=0; i<94; i++) { },No Error,correct_code,Master_Generator
+"if (total = 80) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+while(marks < 5) { marks++; },No Error,correct_code,Master_Generator
+float width; width += 2.02;,Semantic Error,general_error,Master_Generator
+const int y = 80; y = 80 + 1;,Semantic Error,general_error,Master_Generator
+void func() { return 98; },Semantic Error,general_error,Master_Generator
+"while(score < 10) { printf(""%d"", score); }",Logical Error,infinite_loop_trap,Master_Generator
+whle(total < 62) { total++; },Syntax Error,general_error,Master_Generator
+void func() { return 2; },Semantic Error,general_error,Master_Generator
+int id; id = id + 3;,Semantic Error,general_error,Master_Generator
+void func() { return 7; },Semantic Error,general_error,Master_Generator
+whle(score < 79) { score++; },Syntax Error,general_error,Master_Generator
+"if (width == 93) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+const int count = 60; count = 60 + 1;,Semantic Error,general_error,Master_Generator
+while(val < 4) { val++; },No Error,correct_code,Master_Generator
+"if (val = 48) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+const int val = 43; val = 43 + 1;,Semantic Error,general_error,Master_Generator
+const int score = 47; score = 47 + 1;,Semantic Error,general_error,Master_Generator
+const int width = 12; width = 12 + 1;,Semantic Error,general_error,Master_Generator
+float val = 36 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (strcmp(user, ""Exit"") == 0) { }",No Error,correct_code,Master_Generator
+"if (y > 19); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int arr[4]; arr[13] = 68;,Semantic Error,array_out_of_bounds,Master_Generator
+void func() { return 47; },Semantic Error,general_error,Master_Generator
+return 78,Syntax Error,general_error,Master_Generator
+"if (marks = 45) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+for(int i=0; i<70; i++) { },No Error,correct_code,Master_Generator
+"while(count < 10) { printf(""%d"", count); }",Logical Error,infinite_loop_trap,Master_Generator
+"if (id > 75); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int total = 40;,No Error,correct_code,Master_Generator
+return 28,Syntax Error,general_error,Master_Generator
+for(int i=0; i<83; i++) { },No Error,correct_code,Master_Generator
+if (count > 5 & count < 10) { },Logical Error,bitwise_operator_error,Master_Generator
+for(int i=0; i<15; i++) { },No Error,correct_code,Master_Generator
+float avg = x / n;,Logical Error,integer_division_trap,Master_Generator
+"if (val > 19 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+return 35,Syntax Error,general_error,Master_Generator
+whle(id < 83) { id++; },Syntax Error,general_error,Master_Generator
+if (total > 5 && total < 13) { },No Error,correct_code,Master_Generator
+"if (total > 61); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+void func() { return 5; },Semantic Error,general_error,Master_Generator
+int id; id = id + 96;,Semantic Error,general_error,Master_Generator
+int id = 39;,No Error,correct_code,Master_Generator
+if (id = 0) { return; },Logical Error,assignment_in_condition,Master_Generator
+if (y > 5 && y < 19) { },No Error,correct_code,Master_Generator
+int x; x = x + 83;,Semantic Error,general_error,Master_Generator
+"if (y > 32); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int arr[3]; arr[14] = 29;,Semantic Error,array_out_of_bounds,Master_Generator
+const int val = 88; val = 88 + 1;,Semantic Error,general_error,Master_Generator
+if(z=0; z<14; z++) { },Syntax Error,if_for_loop_typo,Master_Generator
+float marks = 5 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (width > 22); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+for(int i=0; i<78; i++) { },No Error,correct_code,Master_Generator
+if (z > 4 && z < 11) { },No Error,correct_code,Master_Generator
+int score = 49;,No Error,correct_code,Master_Generator
+"if (total == 90) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"scanf(""%d"", &y);",No Error,correct_code,Master_Generator
+void func() { return 22; },Semantic Error,general_error,Master_Generator
+if(total=0; total<9; total++) { },Syntax Error,if_for_loop_typo,Master_Generator
+whle(width < 16) { width++; },Syntax Error,general_error,Master_Generator
+int data[3]; x = data[11];,Semantic Error,array_out_of_bounds,Master_Generator
+int x = 37;,No Error,correct_code,Master_Generator
+if (3 < z < 11) { },Logical Error,chained_comparison_error,Master_Generator
+"sacnf(""%d"", &z);",Syntax Error,general_error,Master_Generator
+int val = 59;,No Error,correct_code,Master_Generator
+if (width > 4 && width < 17) { },No Error,correct_code,Master_Generator
+"if (y > 87 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+const int x = 65; x = 65 + 1;,Semantic Error,general_error,Master_Generator
+whle(total < 82) { total++; },Syntax Error,general_error,Master_Generator
+if (id > 3 && id < 18) { },No Error,correct_code,Master_Generator
+if (z = 0) { return; },Logical Error,assignment_in_condition,Master_Generator
+return 91,Syntax Error,general_error,Master_Generator
+while(width < 65) { width++; },No Error,correct_code,Master_Generator
+int width = 8,Syntax Error,general_error,Master_Generator
+int arr[2]; arr[13] = 79;,Semantic Error,array_out_of_bounds,Master_Generator
+if (0 < score < 100) { return; },Logical Error,chained_comparison_error,Master_Generator
+const int count = 40; count = 40 + 1;,Semantic Error,general_error,Master_Generator
+"if (z > 100); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (z > 67 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (x = 49) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+if (2 < x < 17) { },Logical Error,chained_comparison_error,Master_Generator
+if(val=0; val<72; val++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (marks > 19); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+if (5 < width < 14) { },Logical Error,chained_comparison_error,Master_Generator
+void func() { return 4; },Semantic Error,general_error,Master_Generator
+if (id > 3 && id < 20) { },No Error,correct_code,Master_Generator
+const int y = 89; y = 89 + 1;,Semantic Error,general_error,Master_Generator
+"if (count > 79 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+for(int i=0; i<8; i++) { },No Error,correct_code,Master_Generator
+const int y = 65; y = 65 + 1;,Semantic Error,general_error,Master_Generator
+float count; count += 59.2;,Semantic Error,general_error,Master_Generator
+if (marks = 0) { return; },Logical Error,assignment_in_condition,Master_Generator
+whle(count < 27) { count++; },Syntax Error,general_error,Master_Generator
+const int width = 79; width = 79 + 1;,Semantic Error,general_error,Master_Generator
+float val = 55 / 100;,Logical Error,integer_division_trap,Master_Generator
+if(count=0; count<14; count++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (y = 4) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+float val = 3 / 100;,Logical Error,integer_division_trap,Master_Generator
+void func() { return 41; },Semantic Error,general_error,Master_Generator
+void func() { return 36; },Semantic Error,general_error,Master_Generator
+return 24,Syntax Error,general_error,Master_Generator
+"if (strcmp(user, ""Data"") == 0) { }",No Error,correct_code,Master_Generator
+whle(total < 73) { total++; },Syntax Error,general_error,Master_Generator
+"if (y > 40); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+void func() { return 29; },Semantic Error,general_error,Master_Generator
+"sacnf(""%d"", &total);",Syntax Error,general_error,Master_Generator
+const int z = 15; z = 15 + 1;,Semantic Error,general_error,Master_Generator
+float avg = score / 4;,Logical Error,integer_division_trap,Master_Generator
+int x = 81,Syntax Error,general_error,Master_Generator
+int count = 17,Syntax Error,general_error,Master_Generator
+for(int i=0; i<87; i++) { },No Error,correct_code,Master_Generator
+"if (val = 84) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int width = 5;,No Error,correct_code,Master_Generator
+int id = 5,Syntax Error,general_error,Master_Generator
+whle(x < 15) { x++; },Syntax Error,general_error,Master_Generator
+int count = 39;,No Error,correct_code,Master_Generator
+if (0 < x < 100) { return; },Logical Error,chained_comparison_error,Master_Generator
+const int y = 17; y = 17 + 1;,Semantic Error,general_error,Master_Generator
+float marks = 7 / 100.0;,No Error,correct_code,Master_Generator
+int y; y = y + 96;,Semantic Error,general_error,Master_Generator
+"if (strcmp(name, ""Exit"") == 0) { }",No Error,correct_code,Master_Generator
+int arr[2]; arr[18] = 20;,Semantic Error,array_out_of_bounds,Master_Generator
+"if (input == ""1234"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+if (2 < x < 19) { },Logical Error,chained_comparison_error,Master_Generator
+while(val < 56) { val++; },No Error,correct_code,Master_Generator
+whle(y < 8) { y++; },Syntax Error,general_error,Master_Generator
+if (width = 0) { return; },Logical Error,assignment_in_condition,Master_Generator
+"if (count = 24) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int arr[5]; arr[10] = 85;,Semantic Error,array_out_of_bounds,Master_Generator
+const int id = 50; id = 50 + 1;,Semantic Error,general_error,Master_Generator
+const int width = 11; width = 11 + 1;,Semantic Error,general_error,Master_Generator
+const int y = 70; y = 70 + 1;,Semantic Error,general_error,Master_Generator
+int data[4]; x = data[20];,Semantic Error,array_out_of_bounds,Master_Generator
+float val = 59 / 100;,Logical Error,integer_division_trap,Master_Generator
+float x = 20 / 100;,Logical Error,integer_division_trap,Master_Generator
+"printf(""Result: %d\n"", width);",No Error,correct_code,Master_Generator
+"sacnf(""%d"", &marks);",Syntax Error,general_error,Master_Generator
+float total = 86 / 100.0;,No Error,correct_code,Master_Generator
+if (y > 2 && y < 17) { },No Error,correct_code,Master_Generator
+void func() { return 37; },Semantic Error,general_error,Master_Generator
+"if (count = 50) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"if (score > 46 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+int val = 50,Syntax Error,general_error,Master_Generator
+int data[5]; x = data[17];,Semantic Error,array_out_of_bounds,Master_Generator
+float count = 89 / 100.0;,No Error,correct_code,Master_Generator
+int data[5]; x = data[15];,Semantic Error,array_out_of_bounds,Master_Generator
+whle(count < 68) { count++; },Syntax Error,general_error,Master_Generator
+int x; x = x + 87;,Semantic Error,general_error,Master_Generator
+float marks = 59 / 100;,Logical Error,integer_division_trap,Master_Generator
+if (3 < y < 20) { },Logical Error,chained_comparison_error,Master_Generator
+if(width=0; width<5; width++) { },Syntax Error,if_for_loop_typo,Master_Generator
+while(width < 94) { width++; },No Error,correct_code,Master_Generator
+float marks; marks += 84.1;,Semantic Error,general_error,Master_Generator
+int z = 35,Syntax Error,general_error,Master_Generator
+while(width < 20) { width++; },No Error,correct_code,Master_Generator
+float marks = 12 / 100;,Logical Error,integer_division_trap,Master_Generator
+const int x = 13; x = 13 + 1;,Semantic Error,general_error,Master_Generator
+float score = 49 / 100.0;,No Error,correct_code,Master_Generator
+"if (marks = 27) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+while(width < 92) { width++; },No Error,correct_code,Master_Generator
+if(id=0; id<93; id++) { },Syntax Error,if_for_loop_typo,Master_Generator
+if (2 < count < 11) { },Logical Error,chained_comparison_error,Master_Generator
+while(total < 39) { total++; },No Error,correct_code,Master_Generator
+if (width > 4 && width < 19) { },No Error,correct_code,Master_Generator
+int count = 98,Syntax Error,general_error,Master_Generator
+const int marks = 34; marks = 34 + 1;,Semantic Error,general_error,Master_Generator
+const int x = 50; x = 50 + 1;,Semantic Error,general_error,Master_Generator
+"if (width > 88); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (x > 61); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+float id = 14 / 100.0;,No Error,correct_code,Master_Generator
+float x; x += 92.09;,Semantic Error,general_error,Master_Generator
+if (score = 0) { return; },Logical Error,assignment_in_condition,Master_Generator
+if (score > 5 && score < 17) { },No Error,correct_code,Master_Generator
+if (total > 5 & total < 10) { },Logical Error,bitwise_operator_error,Master_Generator
+int count = 72,Syntax Error,general_error,Master_Generator
+float val = 34 / 100;,Logical Error,integer_division_trap,Master_Generator
+whle(width < 41) { width++; },Syntax Error,general_error,Master_Generator
+int arr[3]; arr[16] = 11;,Semantic Error,array_out_of_bounds,Master_Generator
+whle(count < 76) { count++; },Syntax Error,general_error,Master_Generator
+return 80,Syntax Error,general_error,Master_Generator
+whle(y < 75) { y++; },Syntax Error,general_error,Master_Generator
+if (score > 5 && score < 18) { },No Error,correct_code,Master_Generator
+if(val=0; val<4; val++) { },Syntax Error,if_for_loop_typo,Master_Generator
+float y; y += 38.11;,Semantic Error,general_error,Master_Generator
+float score = 92 / 100;,Logical Error,integer_division_trap,Master_Generator
+int score = 98;,No Error,correct_code,Master_Generator
+if(marks=0; marks<59; marks++) { },Syntax Error,if_for_loop_typo,Master_Generator
+for(int i=0; i<85; i++) { },No Error,correct_code,Master_Generator
+void func() { return 96; },Semantic Error,general_error,Master_Generator
+float y; y += 47.32;,Semantic Error,general_error,Master_Generator
+float id = 70 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (x == 6) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+int count; count = count + 56;,Semantic Error,general_error,Master_Generator
+float val; val += 97.19;,Semantic Error,general_error,Master_Generator
+for(int i=0; i<5; i++) { },No Error,correct_code,Master_Generator
+"scanf(""%d"", count);",Syntax Error,scanf_missing_ampersand,Master_Generator
+int arr[5]; arr[11] = 41;,Semantic Error,array_out_of_bounds,Master_Generator
+if (3 < val < 15) { },Logical Error,chained_comparison_error,Master_Generator
+"if (y > 92 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+while(x < 68) { x++; },No Error,correct_code,Master_Generator
+if (z > 5 && z < 10) { },No Error,correct_code,Master_Generator
+int arr[5]; arr[17] = 53;,Semantic Error,array_out_of_bounds,Master_Generator
+int x = 55,Syntax Error,general_error,Master_Generator
+"if (id > 66); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+while(val < 68) { val++; },No Error,correct_code,Master_Generator
+"if (y == 79) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"if (x = 87) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int x; x = x + 98;,Semantic Error,general_error,Master_Generator
+if (3 < val < 17) { },Logical Error,chained_comparison_error,Master_Generator
+if (5 < score < 13) { },Logical Error,chained_comparison_error,Master_Generator
+"if (marks > 39); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+float avg = marks / 2;,Logical Error,integer_division_trap,Master_Generator
+if (total > 4 && total < 13) { },No Error,correct_code,Master_Generator
+int arr[3]; arr[13] = 74;,Semantic Error,array_out_of_bounds,Master_Generator
+whle(z < 87) { z++; },Syntax Error,general_error,Master_Generator
+float score = 96 / 100;,Logical Error,integer_division_trap,Master_Generator
+if(count=0; count<16; count++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int data[3]; x = data[16];,Semantic Error,array_out_of_bounds,Master_Generator
+void func() { return 24; },Semantic Error,general_error,Master_Generator
+float avg = marks / 4;,Logical Error,integer_division_trap,Master_Generator
+"if (strcmp(cmd, ""Admin"") == 0) { }",No Error,correct_code,Master_Generator
+float z; z += 48.95;,Semantic Error,general_error,Master_Generator
+"if (z == 16) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"while(marks < 10) { printf(""%d"", marks); }",Logical Error,infinite_loop_trap,Master_Generator
+float marks = 34 / 100;,Logical Error,integer_division_trap,Master_Generator
+for(int i=0; i<69; i++) { },No Error,correct_code,Master_Generator
+float total; total += 91.08;,Semantic Error,general_error,Master_Generator
+"if (count = 81) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+const int count = 65; count = 65 + 1;,Semantic Error,general_error,Master_Generator
+float z; z += 93.92;,Semantic Error,general_error,Master_Generator
+const int count = 3; count = 3 + 1;,Semantic Error,general_error,Master_Generator
+"if (strcmp(name, ""Admin"") == 0) { }",No Error,correct_code,Master_Generator
+int width = 31;,No Error,correct_code,Master_Generator
+float count = 32 / 100.0;,No Error,correct_code,Master_Generator
+int y = 62,Syntax Error,general_error,Master_Generator
+while(total < 22) { total++; },No Error,correct_code,Master_Generator
+return 92,Syntax Error,general_error,Master_Generator
+const int count = 42; count = 42 + 1;,Semantic Error,general_error,Master_Generator
+"if (name == ""Data"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+int width = 86,Syntax Error,general_error,Master_Generator
+for(int i=0; i<88; i++) { },No Error,correct_code,Master_Generator
+if(marks=0; marks<7; marks++) { },Syntax Error,if_for_loop_typo,Master_Generator
+return 63,Syntax Error,general_error,Master_Generator
+float val = 71 / 100;,Logical Error,integer_division_trap,Master_Generator
+int arr[3]; arr[19] = 48;,Semantic Error,array_out_of_bounds,Master_Generator
+float x; x += 26.33;,Semantic Error,general_error,Master_Generator
+"if (z > 82); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+while(val < 28) { val++; },No Error,correct_code,Master_Generator
+float avg = y / n;,Logical Error,integer_division_trap,Master_Generator
+"if (score == 23) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+if(total=0; total<93; total++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int x = 24;,No Error,correct_code,Master_Generator
+"if (y > 51); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+if(marks=0; marks<97; marks++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (y = 64) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+if(z=0; z<60; z++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (count > 88); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+while(val < 23) { val++; },No Error,correct_code,Master_Generator
+float marks = 54 / 100.0;,No Error,correct_code,Master_Generator
+"if (id > 74 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (width == 41) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"if (marks = 90) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+void func() { return 52; },Semantic Error,general_error,Master_Generator
+int count = 25,Syntax Error,general_error,Master_Generator
+"if (z > 86); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int count = 66;,No Error,correct_code,Master_Generator
+float count = 81 / 100.0;,No Error,correct_code,Master_Generator
+const int total = 77; total = 77 + 1;,Semantic Error,general_error,Master_Generator
+"scanf(""%d"", &width);",No Error,correct_code,Master_Generator
+int z; z = z + 60;,Semantic Error,general_error,Master_Generator
+"if (score > 44); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (y == 13) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+float marks; marks += 97.52;,Semantic Error,general_error,Master_Generator
+int arr[4]; arr[11] = 14;,Semantic Error,array_out_of_bounds,Master_Generator
+int arr[3]; arr[18] = 62;,Semantic Error,array_out_of_bounds,Master_Generator
+int arr[2]; arr[12] = 58;,Semantic Error,array_out_of_bounds,Master_Generator
+void func() { return 10; },Semantic Error,general_error,Master_Generator
+if (count > 2 && count < 17) { },No Error,correct_code,Master_Generator
+"if (total > 16 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (x > 79 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+float total = 67 / 100;,Logical Error,integer_division_trap,Master_Generator
+if(marks=0; marks<15; marks++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int arr[2]; arr[18] = 15;,Semantic Error,array_out_of_bounds,Master_Generator
+if (4 < total < 19) { },Logical Error,chained_comparison_error,Master_Generator
+whle(score < 2) { score++; },Syntax Error,general_error,Master_Generator
+const int score = 14; score = 14 + 1;,Semantic Error,general_error,Master_Generator
+float width = 98 / 100.0;,No Error,correct_code,Master_Generator
+return 18,Syntax Error,general_error,Master_Generator
+int mian() { return 0; },Syntax Error,general_error,Master_Generator
+int total; total = total + 86;,Semantic Error,general_error,Master_Generator
+while(score < 60) { score++; },No Error,correct_code,Master_Generator
+whle(val < 5) { val++; },Syntax Error,general_error,Master_Generator
+"if (input == ""Exit"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+int val = 42,Syntax Error,general_error,Master_Generator
+"if (count = 9) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int arr[3]; arr[13] = 89;,Semantic Error,array_out_of_bounds,Master_Generator
+float marks = 92 / 100;,Logical Error,integer_division_trap,Master_Generator
+if (4 < width < 10) { },Logical Error,chained_comparison_error,Master_Generator
+if(total=0; total<18; total++) { },Syntax Error,if_for_loop_typo,Master_Generator
+float avg = marks / n;,Logical Error,integer_division_trap,Master_Generator
+float marks = 96 / 100;,Logical Error,integer_division_trap,Master_Generator
+int arr[3]; arr[17] = 20;,Semantic Error,array_out_of_bounds,Master_Generator
+"printf(""Result: %d\n"", marks);",No Error,correct_code,Master_Generator
+int arr[2]; arr[17] = 78;,Semantic Error,array_out_of_bounds,Master_Generator
+"prinf(""Value: %d"", id);",Syntax Error,syntax_typo,Master_Generator
+int score = 73,Syntax Error,general_error,Master_Generator
+if(id=0; id<2; id++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (x == 34) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"if (x > 4); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+return 88,Syntax Error,general_error,Master_Generator
+int total = 67;,No Error,correct_code,Master_Generator
+float avg = id / 4;,Logical Error,integer_division_trap,Master_Generator
+"scanf(""%d"", width); printf(""Val: %d"", width);",Syntax Error,scanf_missing_ampersand,Master_Generator
+whle(marks < 89) { marks++; },Syntax Error,general_error,Master_Generator
+const int total = 95; total = 95 + 1;,Semantic Error,general_error,Master_Generator
+"if (y > 93 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (count > 48); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (width > 76 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (width > 96); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (width > 61); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (strcmp(pass, ""Exit"") == 0) { }",No Error,correct_code,Master_Generator
+"if (z > 49); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+whle(z < 93) { z++; },Syntax Error,general_error,Master_Generator
+"if (score > 9 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+float avg = z / 4;,Logical Error,integer_division_trap,Master_Generator
+if (3 < width < 10) { },Logical Error,chained_comparison_error,Master_Generator
+"if (id > 77); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int arr[3]; arr[19] = 50;,Semantic Error,array_out_of_bounds,Master_Generator
+"if (total > 12); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+if (total > 4 && total < 17) { },No Error,correct_code,Master_Generator
+void func() { return 86; },Semantic Error,general_error,Master_Generator
+"if (user == ""Exit"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+"scanf(""%d"", score);",Syntax Error,scanf_missing_ampersand,Master_Generator
+float x; x += 15.85;,Semantic Error,general_error,Master_Generator
+int arr[5]; arr[13] = 98;,Semantic Error,array_out_of_bounds,Master_Generator
+void func() { return 45; },Semantic Error,general_error,Master_Generator
+int score; score = score + 37;,Semantic Error,general_error,Master_Generator
+"if (score > 33 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"scanf(""%d"", &count);",No Error,correct_code,Master_Generator
+float score; score += 43.36;,Semantic Error,general_error,Master_Generator
+int val = 73,Syntax Error,general_error,Master_Generator
+"FILE *fp = fopen(""data.txt"", ""r""); fprintf(fp, ""Hello"");",Semantic Error,unsafe_file_io,Master_Generator
+int total; total = total + 17;,Semantic Error,general_error,Master_Generator
+"if (cmd == ""Exit"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+void func() { return 19; },Semantic Error,general_error,Master_Generator
+int marks = 10,Syntax Error,general_error,Master_Generator
+while(width < 42) { width++; },No Error,correct_code,Master_Generator
+"if(i=0; i<10; i++) { printf(""%d"", i); }",Syntax Error,if_for_loop_typo,Master_Generator
+"if (pass == ""Exit"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+void func() { return 30; },Semantic Error,general_error,Master_Generator
+int val = 45;,No Error,correct_code,Master_Generator
+if (x > 4 && x < 14) { },No Error,correct_code,Master_Generator
+"if (id > 7 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+int marks = 18,Syntax Error,general_error,Master_Generator
+"if (width = 98) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int arr[2]; arr[17] = 27;,Semantic Error,array_out_of_bounds,Master_Generator
+"sacnf(""%d"", &x);",Syntax Error,general_error,Master_Generator
+"if (marks == 76) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+return 57,Syntax Error,general_error,Master_Generator
+"if (val > 82 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+float z = 42 / 100;,Logical Error,integer_division_trap,Master_Generator
+if (z > 4 && z < 10) { },No Error,correct_code,Master_Generator
+return 31,Syntax Error,general_error,Master_Generator
+int data[4]; x = data[17];,Semantic Error,array_out_of_bounds,Master_Generator
+float count = 64 / 100;,Logical Error,integer_division_trap,Master_Generator
+float marks = 32 / 100.0;,No Error,correct_code,Master_Generator
+int z; z = z + 74;,Semantic Error,general_error,Master_Generator
+"if (marks = 92) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"while(width < 10) { printf(""%d"", width); }",Logical Error,infinite_loop_trap,Master_Generator
+int y = 9;,No Error,correct_code,Master_Generator
+if(count=0; count<12; count++) { },Syntax Error,if_for_loop_typo,Master_Generator
+float x = 53 / 100;,Logical Error,integer_division_trap,Master_Generator
+"printf(""Result: %d\n"", y);",No Error,correct_code,Master_Generator
+"if (score == 91) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+int y = 7;,No Error,correct_code,Master_Generator
+int val; val = val + 46;,Semantic Error,general_error,Master_Generator
+"if (val > 6 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+return 67,Syntax Error,general_error,Master_Generator
+int marks = 87,Syntax Error,general_error,Master_Generator
+void func() { return 88; },Semantic Error,general_error,Master_Generator
+if(count=0; count<93; count++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (val > 9); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (score > 61); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+float score = 6 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (x > 48); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"sacnf(""%d"", &val);",Syntax Error,general_error,Master_Generator
+float score; score += 7.57;,Semantic Error,general_error,Master_Generator
+int arr[5]; arr[16] = 20;,Semantic Error,array_out_of_bounds,Master_Generator
+if (2 < y < 16) { },Logical Error,chained_comparison_error,Master_Generator
+whle(marks < 57) { marks++; },Syntax Error,general_error,Master_Generator
+void func() { return 50; },Semantic Error,general_error,Master_Generator
+"prinf(""Value: %d"", val);",Syntax Error,syntax_typo,Master_Generator
+int marks; marks = marks + 86;,Semantic Error,general_error,Master_Generator
+int y = 68;,No Error,correct_code,Master_Generator
+float width = 35 / 100;,Logical Error,integer_division_trap,Master_Generator
+float avg = x / 4;,Logical Error,integer_division_trap,Master_Generator
+if(id=0; id<83; id++) { },Syntax Error,if_for_loop_typo,Master_Generator
+if(val=0; val<14; val++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int id; id = id + 46;,Semantic Error,general_error,Master_Generator
+if (count > 2 && count < 19) { },No Error,correct_code,Master_Generator
+"if (count > 85 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+return 83,Syntax Error,general_error,Master_Generator
+float val = 96 / 100.0;,No Error,correct_code,Master_Generator
+"if (x == 11) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"scanf(""%d"", marks); printf(""Val: %d"", marks);",Syntax Error,scanf_missing_ampersand,Master_Generator
+"if (total > 15); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+float count = 66 / 100.0;,No Error,correct_code,Master_Generator
+float score; score += 31.97;,Semantic Error,general_error,Master_Generator
+int arr[3]; arr[15] = 72;,Semantic Error,array_out_of_bounds,Master_Generator
+if (4 < id < 15) { },Logical Error,chained_comparison_error,Master_Generator
+int data[4]; x = data[16];,Semantic Error,array_out_of_bounds,Master_Generator
+for(int i=0; i<59; i++) { },No Error,correct_code,Master_Generator
+"if (id = 31) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+for(int i=0; i<39; i++) { },No Error,correct_code,Master_Generator
+if(score=0; score<96; score++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (marks > 34); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+float z; z += 80.24;,Semantic Error,general_error,Master_Generator
+"if (x = 51) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"if (id = 17) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"if (total = 81) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+float width = 77 / 100;,Logical Error,integer_division_trap,Master_Generator
+float score; score += 50.29;,Semantic Error,general_error,Master_Generator
+void func() { return 93; },Semantic Error,general_error,Master_Generator
+int total = 15,Syntax Error,general_error,Master_Generator
+"if (id = 98) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+while(z < 27) { z++; },No Error,correct_code,Master_Generator
+int data[3]; x = data[14];,Semantic Error,array_out_of_bounds,Master_Generator
+int width; width = width + 66;,Semantic Error,general_error,Master_Generator
+"if (marks == 40) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+whle(y < 20) { y++; },Syntax Error,general_error,Master_Generator
+return 41,Syntax Error,general_error,Master_Generator
+int data[5]; x = data[19];,Semantic Error,array_out_of_bounds,Master_Generator
+"if (val > 36); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+float marks = 72 / 100.0;,No Error,correct_code,Master_Generator
+float count; count += 54.13;,Semantic Error,general_error,Master_Generator
+if (score > 3 && score < 10) { },No Error,correct_code,Master_Generator
+void func() { return 56; },Semantic Error,general_error,Master_Generator
+"if (name == ""Start"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+int id; id = id + 56;,Semantic Error,general_error,Master_Generator
+int z; z = z + 28;,Semantic Error,general_error,Master_Generator
+float avg = total / 2;,Logical Error,integer_division_trap,Master_Generator
+if (val = 0) { return; },Logical Error,assignment_in_condition,Master_Generator
+int arr[3]; arr[14] = 11;,Semantic Error,array_out_of_bounds,Master_Generator
+return 62,Syntax Error,general_error,Master_Generator
+"if (id = 59) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+if (3 < marks < 20) { },Logical Error,chained_comparison_error,Master_Generator
+int total = 69;,No Error,correct_code,Master_Generator
+void func() { return 94; },Semantic Error,general_error,Master_Generator
+int arr[4]; arr[11] = 54;,Semantic Error,array_out_of_bounds,Master_Generator
+"if (width == 55) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+float x; x += 65.97;,Semantic Error,general_error,Master_Generator
+float z = 36 / 100;,Logical Error,integer_division_trap,Master_Generator
+void func() { return 32; },Semantic Error,general_error,Master_Generator
+"if (marks > 61 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+whle(count < 48) { count++; },Syntax Error,general_error,Master_Generator
+const int z = 3; z = 3 + 1;,Semantic Error,general_error,Master_Generator
+"if (score == 77) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+int score = 71;,No Error,correct_code,Master_Generator
+int total; total = total + 85;,Semantic Error,general_error,Master_Generator
+"if (total > 34); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+while(total < 77) { total++; },No Error,correct_code,Master_Generator
+whle(val < 11) { val++; },Syntax Error,general_error,Master_Generator
+return 77,Syntax Error,general_error,Master_Generator
+"if (y > 68); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int arr[3]; arr[13] = 92;,Semantic Error,array_out_of_bounds,Master_Generator
+int val = 60;,No Error,correct_code,Master_Generator
+const int total = 10; total = 10 + 1;,Semantic Error,general_error,Master_Generator
+if(score=0; score<33; score++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (score == 61) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+int y = 61;,No Error,correct_code,Master_Generator
+"if (cmd == ""Data"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+int count; count = count + 73;,Semantic Error,general_error,Master_Generator
+"if (val > 52 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+int val; val = val + 64;,Semantic Error,general_error,Master_Generator
+return 51,Syntax Error,general_error,Master_Generator
+int total = 14;,No Error,correct_code,Master_Generator
+int data[2]; x = data[17];,Semantic Error,array_out_of_bounds,Master_Generator
+const int id = 17; id = 17 + 1;,Semantic Error,general_error,Master_Generator
+"if (name == ""Admin"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (x == 89) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+whle(val < 84) { val++; },Syntax Error,general_error,Master_Generator
+return 73,Syntax Error,general_error,Master_Generator
+if (3 < marks < 18) { },Logical Error,chained_comparison_error,Master_Generator
+"if (z == 20) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+int data[5]; x = data[20];,Semantic Error,array_out_of_bounds,Master_Generator
+if (4 < count < 15) { },Logical Error,chained_comparison_error,Master_Generator
+float val = 29 / 100;,Logical Error,integer_division_trap,Master_Generator
+if(score=0; score<47; score++) { },Syntax Error,if_for_loop_typo,Master_Generator
+if (count = 0) { return; },Logical Error,assignment_in_condition,Master_Generator
+if(val=0; val<46; val++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int arr[3]; arr[12] = 35;,Semantic Error,array_out_of_bounds,Master_Generator
+int score; score = score + 9;,Semantic Error,general_error,Master_Generator
+whle(val < 43) { val++; },Syntax Error,general_error,Master_Generator
+float avg = score / n;,Logical Error,integer_division_trap,Master_Generator
+if (2 < width < 16) { },Logical Error,chained_comparison_error,Master_Generator
+for(int i=0; i<66; i++) { },No Error,correct_code,Master_Generator
+"if (total = 84) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+if (5 < width < 11) { },Logical Error,chained_comparison_error,Master_Generator
+int id = 86,Syntax Error,general_error,Master_Generator
+"if (val == 51) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"prinf(""Value: %d"", score);",Syntax Error,syntax_typo,Master_Generator
+if (3 < total < 18) { },Logical Error,chained_comparison_error,Master_Generator
+int total = 81;,No Error,correct_code,Master_Generator
+float count = 10 / 100.0;,No Error,correct_code,Master_Generator
+if (2 < score < 14) { },Logical Error,chained_comparison_error,Master_Generator
+void func() { return 72; },Semantic Error,general_error,Master_Generator
+if (3 < x < 20) { },Logical Error,chained_comparison_error,Master_Generator
+if (y = 0) { return; },Logical Error,assignment_in_condition,Master_Generator
+whle(score < 76) { score++; },Syntax Error,general_error,Master_Generator
+int data[2]; x = data[13];,Semantic Error,array_out_of_bounds,Master_Generator
+whle(val < 37) { val++; },Syntax Error,general_error,Master_Generator
+if(marks=0; marks<34; marks++) { },Syntax Error,if_for_loop_typo,Master_Generator
+while(total < 71) { total++; },No Error,correct_code,Master_Generator
+"if (z > 95 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (strcmp(input, ""Admin"") == 0) { }",No Error,correct_code,Master_Generator
+int score; score = score + 34;,Semantic Error,general_error,Master_Generator
+"if (score = 74) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int arr[3]; arr[10] = 5;,Semantic Error,array_out_of_bounds,Master_Generator
+"if (val == 3) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+if (y > 5 & y < 10) { },Logical Error,bitwise_operator_error,Master_Generator
+whle(count < 77) { count++; },Syntax Error,general_error,Master_Generator
+"if (z > 71); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int z = 27,Syntax Error,general_error,Master_Generator
+whle(marks < 88) { marks++; },Syntax Error,general_error,Master_Generator
+for(int i=0; i<62; i++) { },No Error,correct_code,Master_Generator
+whle(x < 68) { x++; },Syntax Error,general_error,Master_Generator
+int width = 79,Syntax Error,general_error,Master_Generator
+"if (user == ""1234"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+void func() { return 75; },Semantic Error,general_error,Master_Generator
+if (5 < z < 10) { },Logical Error,chained_comparison_error,Master_Generator
+int z; z = z + 81;,Semantic Error,general_error,Master_Generator
+void func() { return 51; },Semantic Error,general_error,Master_Generator
+if (marks > 5 && marks < 16) { },No Error,correct_code,Master_Generator
+if(z=0; z<15; z++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (pass == ""Start"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+return 22,Syntax Error,general_error,Master_Generator
+for(int i=0; i<72; i++) { },No Error,correct_code,Master_Generator
+float count; count += 82.22;,Semantic Error,general_error,Master_Generator
+if (x > 2 && x < 12) { },No Error,correct_code,Master_Generator
+if (z > 3 && z < 16) { },No Error,correct_code,Master_Generator
+float z = 13 / 100.0;,No Error,correct_code,Master_Generator
+"if (count > 51); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+while(z < 90) { z++; },No Error,correct_code,Master_Generator
+"if (count == 25) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+for(int i=0; i<74; i++) { },No Error,correct_code,Master_Generator
+"if (x = 36) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"scanf(""%d"", id); printf(""Val: %d"", id);",Syntax Error,scanf_missing_ampersand,Master_Generator
+int count; count = count + 95;,Semantic Error,general_error,Master_Generator
+int arr[4]; arr[15] = 76;,Semantic Error,array_out_of_bounds,Master_Generator
+const int x = 32; x = 32 + 1;,Semantic Error,general_error,Master_Generator
+whle(score < 71) { score++; },Syntax Error,general_error,Master_Generator
+"scanf(""%d"", z);",Syntax Error,scanf_missing_ampersand,Master_Generator
+"printf(""Result: %d\n"", id);",No Error,correct_code,Master_Generator
+"if (marks > 18 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+while(x < 52) { x++; },No Error,correct_code,Master_Generator
+"if (marks > 99 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+float id; id += 38.2;,Semantic Error,general_error,Master_Generator
+void func() { return 20; },Semantic Error,general_error,Master_Generator
+for(int i=0; i<33; i++) { },No Error,correct_code,Master_Generator
+"if (id > 28); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int val = 70;,No Error,correct_code,Master_Generator
+int marks; marks = marks + 67;,Semantic Error,general_error,Master_Generator
+int data[4]; x = data[11];,Semantic Error,array_out_of_bounds,Master_Generator
+"printf(""Result: %d\n"", count);",No Error,correct_code,Master_Generator
+if(val=0; val<93; val++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (strcmp(cmd, ""Data"") == 0) { }",No Error,correct_code,Master_Generator
+float count; count += 5.76;,Semantic Error,general_error,Master_Generator
+if (val > 4 && val < 19) { },No Error,correct_code,Master_Generator
+float count = 17 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (score = 99) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+for(int i=0; i<36; i++) { },No Error,correct_code,Master_Generator
+if (total = 0) { return; },Logical Error,assignment_in_condition,Master_Generator
+if (3 < y < 11) { },Logical Error,chained_comparison_error,Master_Generator
+float avg = count / 4;,Logical Error,integer_division_trap,Master_Generator
+"if (width = 54) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int marks; marks = marks + 80;,Semantic Error,general_error,Master_Generator
+if (marks > 5 & marks < 10) { },Logical Error,bitwise_operator_error,Master_Generator
+int score = 80,Syntax Error,general_error,Master_Generator
+int arr[5]; arr[19] = 34;,Semantic Error,array_out_of_bounds,Master_Generator
+while(marks < 46) { marks++; },No Error,correct_code,Master_Generator
+"if (marks == 81) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"if (total > 44); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int width = 87,Syntax Error,general_error,Master_Generator
+int arr[4]; arr[16] = 58;,Semantic Error,array_out_of_bounds,Master_Generator
+float val = 70 / 100.0;,No Error,correct_code,Master_Generator
+const int z = 39; z = 39 + 1;,Semantic Error,general_error,Master_Generator
+float val; val += 34.86;,Semantic Error,general_error,Master_Generator
+if (2 < z < 10) { },Logical Error,chained_comparison_error,Master_Generator
+void func() { return 15; },Semantic Error,general_error,Master_Generator
+int val; val = val + 10;,Semantic Error,general_error,Master_Generator
+"if (total > 92 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+int data[3]; x = data[17];,Semantic Error,array_out_of_bounds,Master_Generator
+"if (score = 46) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+const int width = 42; width = 42 + 1;,Semantic Error,general_error,Master_Generator
+float width; width += 13.45;,Semantic Error,general_error,Master_Generator
+if (5 < marks < 20) { },Logical Error,chained_comparison_error,Master_Generator
+int count = 40,Syntax Error,general_error,Master_Generator
+"if (count > 98); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (score > 6); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+if (x > 5 & x < 10) { },Logical Error,bitwise_operator_error,Master_Generator
+"if (strcmp(user, ""1234"") == 0) { }",No Error,correct_code,Master_Generator
+"if (id > 29 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+if(count=0; count<76; count++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (z = 53) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int arr[5]; arr[10] = 31;,Semantic Error,array_out_of_bounds,Master_Generator
+return 50,Syntax Error,general_error,Master_Generator
+if (x > 2 && x < 15) { },No Error,correct_code,Master_Generator
+int arr[3]; arr[17] = 80;,Semantic Error,array_out_of_bounds,Master_Generator
+int id = 59,Syntax Error,general_error,Master_Generator
+int arr[4]; arr[15] = 37;,Semantic Error,array_out_of_bounds,Master_Generator
+int val; val = val + 88;,Semantic Error,general_error,Master_Generator
+int arr[3]; arr[13] = 96;,Semantic Error,array_out_of_bounds,Master_Generator
+float z = 92 / 100.0;,No Error,correct_code,Master_Generator
+int data[2]; x = data[15];,Semantic Error,array_out_of_bounds,Master_Generator
+int z = 50;,No Error,correct_code,Master_Generator
+if (5 < count < 16) { },Logical Error,chained_comparison_error,Master_Generator
+float val; val += 16.71;,Semantic Error,general_error,Master_Generator
+int y = 85;,No Error,correct_code,Master_Generator
+float x; x += 10.83;,Semantic Error,general_error,Master_Generator
+int x = 50,Syntax Error,general_error,Master_Generator
+int arr[2]; arr[18] = 45;,Semantic Error,array_out_of_bounds,Master_Generator
+if (3 < id < 17) { },Logical Error,chained_comparison_error,Master_Generator
+"if (x == 82) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+if (4 < score < 20) { },Logical Error,chained_comparison_error,Master_Generator
+return 93,Syntax Error,general_error,Master_Generator
+float z; z += 64.42;,Semantic Error,general_error,Master_Generator
+const int marks = 86; marks = 86 + 1;,Semantic Error,general_error,Master_Generator
+float id = 99 / 100.0;,No Error,correct_code,Master_Generator
+if (2 < x < 13) { },Logical Error,chained_comparison_error,Master_Generator
+if (5 < x < 20) { },Logical Error,chained_comparison_error,Master_Generator
+int width = 51,Syntax Error,general_error,Master_Generator
+if(z=0; z<26; z++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (marks > 33 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (score = 13) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int total = 2;,No Error,correct_code,Master_Generator
+float y = 68 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (count == 100) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+if (0 < marks < 100) { return; },Logical Error,chained_comparison_error,Master_Generator
+"if (width > 74); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int count; count = count + 30;,Semantic Error,general_error,Master_Generator
+int total; total = total + 48;,Semantic Error,general_error,Master_Generator
+"if (id == 73) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+int arr[5]; arr[11] = 42;,Semantic Error,array_out_of_bounds,Master_Generator
+float score = 28 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (total == 12) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+float marks = 80 / 100.0;,No Error,correct_code,Master_Generator
+void func() { return 83; },Semantic Error,general_error,Master_Generator
+float width; width += 47.44;,Semantic Error,general_error,Master_Generator
+const int y = 19; y = 19 + 1;,Semantic Error,general_error,Master_Generator
+return 48,Syntax Error,general_error,Master_Generator
+"if (count = 21) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int data[3]; x = data[19];,Semantic Error,array_out_of_bounds,Master_Generator
+int arr[2]; arr[19] = 19;,Semantic Error,array_out_of_bounds,Master_Generator
+int count = 80,Syntax Error,general_error,Master_Generator
+"if (id > 35 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+if (width > 5 && width < 15) { },No Error,correct_code,Master_Generator
+int arr[2]; arr[19] = 69;,Semantic Error,array_out_of_bounds,Master_Generator
+"if (marks = 96) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+float val = 56 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (x == 15) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+if(score=0; score<5; score++) { },Syntax Error,if_for_loop_typo,Master_Generator
+float score = 84 / 100;,Logical Error,integer_division_trap,Master_Generator
+const int width = 68; width = 68 + 1;,Semantic Error,general_error,Master_Generator
+whle(val < 62) { val++; },Syntax Error,general_error,Master_Generator
+int total = 17,Syntax Error,general_error,Master_Generator
+int arr[2]; arr[17] = 77;,Semantic Error,array_out_of_bounds,Master_Generator
+const int score = 77; score = 77 + 1;,Semantic Error,general_error,Master_Generator
+whle(id < 32) { id++; },Syntax Error,general_error,Master_Generator
+int total = 46;,No Error,correct_code,Master_Generator
+int arr[3]; arr[14] = 61;,Semantic Error,array_out_of_bounds,Master_Generator
+float marks = 13 / 100.0;,No Error,correct_code,Master_Generator
+int score = 13;,No Error,correct_code,Master_Generator
+int data[4]; x = data[14];,Semantic Error,array_out_of_bounds,Master_Generator
+"scanf(""%d"", val);",Syntax Error,scanf_missing_ampersand,Master_Generator
+if (total > 3 && total < 17) { },No Error,correct_code,Master_Generator
+float z = 48 / 100;,Logical Error,integer_division_trap,Master_Generator
+if (5 < width < 19) { },Logical Error,chained_comparison_error,Master_Generator
+int arr[4]; arr[10] = 67;,Semantic Error,array_out_of_bounds,Master_Generator
+whle(width < 13) { width++; },Syntax Error,general_error,Master_Generator
+if(val=0; val<60; val++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int count; count = count + 100;,Semantic Error,general_error,Master_Generator
+while(total < 31) { total++; },No Error,correct_code,Master_Generator
+int total; total = total + 24;,Semantic Error,general_error,Master_Generator
+"if (width > 33 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if(i=0; i<4; i++) { printf(""%d"", i); }",Syntax Error,if_for_loop_typo,Master_Generator
+return 86,Syntax Error,general_error,Master_Generator
+float val = 49 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (total == 88) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+if(marks=0; marks<60; marks++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"scanf(""%d"", &id);",No Error,correct_code,Master_Generator
+int id = 73;,No Error,correct_code,Master_Generator
+int z = 55;,No Error,correct_code,Master_Generator
+return 99,Syntax Error,general_error,Master_Generator
+"if (count = 3) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int marks = 62,Syntax Error,general_error,Master_Generator
+"scanf(""%d"", &marks);",No Error,correct_code,Master_Generator
+"if (strcmp(input, ""1234"") == 0) { }",No Error,correct_code,Master_Generator
+int z = 40;,No Error,correct_code,Master_Generator
+float width = 61 / 100;,Logical Error,integer_division_trap,Master_Generator
+"while(id < 10) { printf(""%d"", id); }",Logical Error,infinite_loop_trap,Master_Generator
+int arr[2]; arr[17] = 42;,Semantic Error,array_out_of_bounds,Master_Generator
+float count = 19 / 100;,Logical Error,integer_division_trap,Master_Generator
+float avg = score / 2;,Logical Error,integer_division_trap,Master_Generator
+for(int i=0; i<71; i++) { },No Error,correct_code,Master_Generator
+"if (width = 85) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"if (input == ""Start"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (val == 38) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+int arr[2]; arr[20] = 25;,Semantic Error,array_out_of_bounds,Master_Generator
+return 66,Syntax Error,general_error,Master_Generator
+int id = 56;,No Error,correct_code,Master_Generator
+float id = 84 / 100;,Logical Error,integer_division_trap,Master_Generator
+int total = 45;,No Error,correct_code,Master_Generator
+for(int i=0; i<90; i++) { },No Error,correct_code,Master_Generator
+return 94,Syntax Error,general_error,Master_Generator
+"if (val == 43) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+int data[2]; x = data[19];,Semantic Error,array_out_of_bounds,Master_Generator
+int marks; marks = marks + 68;,Semantic Error,general_error,Master_Generator
+float marks = 55 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (total > 57 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+if (2 < id < 15) { },Logical Error,chained_comparison_error,Master_Generator
+if(id=0; id<9; id++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int arr[4]; arr[12] = 57;,Semantic Error,array_out_of_bounds,Master_Generator
+"if (width = 97) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int data[4]; x = data[18];,Semantic Error,array_out_of_bounds,Master_Generator
+"if (score = 60) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+float x = 22 / 100;,Logical Error,integer_division_trap,Master_Generator
+if(id=0; id<62; id++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (x = 7) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+float total; total += 33.63;,Semantic Error,general_error,Master_Generator
+if(total=0; total<8; total++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (marks > 88 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+if (2 < y < 19) { },Logical Error,chained_comparison_error,Master_Generator
+"if (y > 66 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+if (4 < marks < 14) { },Logical Error,chained_comparison_error,Master_Generator
+if (score > 5 & score < 10) { },Logical Error,bitwise_operator_error,Master_Generator
+float avg = id / 10;,Logical Error,integer_division_trap,Master_Generator
+if(score=0; score<87; score++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (total > 21 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+if (marks > 3 && marks < 18) { },No Error,correct_code,Master_Generator
+int y = 33;,No Error,correct_code,Master_Generator
+int arr[2]; arr[19] = 48;,Semantic Error,array_out_of_bounds,Master_Generator
+int id = 32;,No Error,correct_code,Master_Generator
+float marks = 4 / 100.0;,No Error,correct_code,Master_Generator
+int data[5]; x = data[13];,Semantic Error,array_out_of_bounds,Master_Generator
+"if (count > 2 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+if(y=0; y<36; y++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int y = 78;,No Error,correct_code,Master_Generator
+whle(val < 50) { val++; },Syntax Error,general_error,Master_Generator
+while(z < 20) { z++; },No Error,correct_code,Master_Generator
+int z = 64,Syntax Error,general_error,Master_Generator
+float score = 77 / 100;,Logical Error,integer_division_trap,Master_Generator
+const int count = 77; count = 77 + 1;,Semantic Error,general_error,Master_Generator
+float val; val += 34.3;,Semantic Error,general_error,Master_Generator
+int x = 4,Syntax Error,general_error,Master_Generator
+if(width=0; width<77; width++) { },Syntax Error,if_for_loop_typo,Master_Generator
+if (4 < count < 19) { },Logical Error,chained_comparison_error,Master_Generator
+int count = 52,Syntax Error,general_error,Master_Generator
+"if (marks == 12) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"if (marks > 80); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+if (x > 5 && x < 18) { },No Error,correct_code,Master_Generator
+if(width=0; width<24; width++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int x = 43;,No Error,correct_code,Master_Generator
+while(count < 79) { count++; },No Error,correct_code,Master_Generator
+if(z=0; z<94; z++) { },Syntax Error,if_for_loop_typo,Master_Generator
+float val; val += 48.36;,Semantic Error,general_error,Master_Generator
+if (0 < width < 100) { return; },Logical Error,chained_comparison_error,Master_Generator
+int marks = 17,Syntax Error,general_error,Master_Generator
+"if (count = 94) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"if (marks == 93) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+int id = 22,Syntax Error,general_error,Master_Generator
+float y; y += 23.14;,Semantic Error,general_error,Master_Generator
+float width = 29 / 100;,Logical Error,integer_division_trap,Master_Generator
+int score = 84,Syntax Error,general_error,Master_Generator
+const int count = 94; count = 94 + 1;,Semantic Error,general_error,Master_Generator
+const int count = 48; count = 48 + 1;,Semantic Error,general_error,Master_Generator
+int data[3]; x = data[12];,Semantic Error,array_out_of_bounds,Master_Generator
+if(score=0; score<51; score++) { },Syntax Error,if_for_loop_typo,Master_Generator
+if (5 < total < 19) { },Logical Error,chained_comparison_error,Master_Generator
+float score = 80 / 100.0;,No Error,correct_code,Master_Generator
+while(id < 50) { id++; },No Error,correct_code,Master_Generator
+"if (y = 100) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+whle(x < 10) { x++; },Syntax Error,general_error,Master_Generator
+while(marks < 69) { marks++; },No Error,correct_code,Master_Generator
+const int width = 73; width = 73 + 1;,Semantic Error,general_error,Master_Generator
+for(int i=0; i<47; i++) { },No Error,correct_code,Master_Generator
+"if (x = 57) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+float id; id += 67.45;,Semantic Error,general_error,Master_Generator
+float avg = val / 4;,Logical Error,integer_division_trap,Master_Generator
+"if (count > 54 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+if (val > 5 & val < 10) { },Logical Error,bitwise_operator_error,Master_Generator
+"scanf(""%d"", width);",Syntax Error,scanf_missing_ampersand,Master_Generator
+float avg = count / 10;,Logical Error,integer_division_trap,Master_Generator
+float count; count += 30.88;,Semantic Error,general_error,Master_Generator
+if (5 < id < 13) { },Logical Error,chained_comparison_error,Master_Generator
+float marks = 69 / 100;,Logical Error,integer_division_trap,Master_Generator
+if (5 < score < 16) { },Logical Error,chained_comparison_error,Master_Generator
+float id = 46 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (strcmp(cmd, ""Start"") == 0) { }",No Error,correct_code,Master_Generator
+"if (y > 73 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+float z = 65 / 100;,Logical Error,integer_division_trap,Master_Generator
+if (5 < total < 18) { },Logical Error,chained_comparison_error,Master_Generator
+"scanf(""%d"", z); printf(""Val: %d"", z);",Syntax Error,scanf_missing_ampersand,Master_Generator
+while(count < 31) { count++; },No Error,correct_code,Master_Generator
+"if (pass == ""1234"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+if (count > 5 && count < 16) { },No Error,correct_code,Master_Generator
+int arr[2]; arr[17] = 10;,Semantic Error,array_out_of_bounds,Master_Generator
+int width = 45;,No Error,correct_code,Master_Generator
+"if (strcmp(user, ""Start"") == 0) { }",No Error,correct_code,Master_Generator
+while(width < 5) { width++; },No Error,correct_code,Master_Generator
+int data[3]; x = data[20];,Semantic Error,array_out_of_bounds,Master_Generator
+const int marks = 77; marks = 77 + 1;,Semantic Error,general_error,Master_Generator
+int data[4]; x = data[19];,Semantic Error,array_out_of_bounds,Master_Generator
+"if (score = 30) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"if (x == 55) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+void func() { return 66; },Semantic Error,general_error,Master_Generator
+float val = 81 / 100.0;,No Error,correct_code,Master_Generator
+if (y > 3 && y < 14) { },No Error,correct_code,Master_Generator
+const int total = 94; total = 94 + 1;,Semantic Error,general_error,Master_Generator
+"if(i=0; i<2; i++) { printf(""%d"", i); }",Syntax Error,if_for_loop_typo,Master_Generator
+int z = 87,Syntax Error,general_error,Master_Generator
+if (4 < z < 14) { },Logical Error,chained_comparison_error,Master_Generator
+return 74,Syntax Error,general_error,Master_Generator
+return 6,Syntax Error,general_error,Master_Generator
+float id = 64 / 100;,Logical Error,integer_division_trap,Master_Generator
+int x = 89,Syntax Error,general_error,Master_Generator
+int count = 29,Syntax Error,general_error,Master_Generator
+int width; width = width + 47;,Semantic Error,general_error,Master_Generator
+return 30,Syntax Error,general_error,Master_Generator
+for(int i=0; i<4; i++) { },No Error,correct_code,Master_Generator
+float total = 9 / 100.0;,No Error,correct_code,Master_Generator
+int width; width = width + 99;,Semantic Error,general_error,Master_Generator
+if (0 < z < 100) { return; },Logical Error,chained_comparison_error,Master_Generator
+while(width < 73) { width++; },No Error,correct_code,Master_Generator
+"if (score > 20 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+int width = 74,Syntax Error,general_error,Master_Generator
+"if (y == 50) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+int z = 5,Syntax Error,general_error,Master_Generator
+const int count = 8; count = 8 + 1;,Semantic Error,general_error,Master_Generator
+for(int i=0; i<98; i++) { },No Error,correct_code,Master_Generator
+"if (x > 29 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+float val = 16 / 100.0;,No Error,correct_code,Master_Generator
+if (5 < y < 18) { },Logical Error,chained_comparison_error,Master_Generator
+float width = 56 / 100.0;,No Error,correct_code,Master_Generator
+for(int i=0; i<31; i++) { },No Error,correct_code,Master_Generator
+int marks = 35,Syntax Error,general_error,Master_Generator
+"if (width = 42) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+return 97,Syntax Error,general_error,Master_Generator
+int main() { return 0; ,Syntax Error,general_error,Master_Generator
+int arr[3]; arr[11] = 49;,Semantic Error,array_out_of_bounds,Master_Generator
+whle(count < 45) { count++; },Syntax Error,general_error,Master_Generator
+float marks = 8 / 100.0;,No Error,correct_code,Master_Generator
+if (2 < val < 13) { },Logical Error,chained_comparison_error,Master_Generator
+int x = 19;,No Error,correct_code,Master_Generator
+if (y > 4 && y < 16) { },No Error,correct_code,Master_Generator
+int arr[2]; arr[17] = 55;,Semantic Error,array_out_of_bounds,Master_Generator
+"if (y > 14 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+whle(z < 86) { z++; },Syntax Error,general_error,Master_Generator
+while(y < 73) { y++; },No Error,correct_code,Master_Generator
+while(x < 10) { x++; },No Error,correct_code,Master_Generator
+whle(count < 64) { count++; },Syntax Error,general_error,Master_Generator
+float x = 14 / 100.0;,No Error,correct_code,Master_Generator
+if (4 < score < 10) { },Logical Error,chained_comparison_error,Master_Generator
+"if (y > 100 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (width > 41 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (id > 40); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int arr[5]; arr[11] = 97;,Semantic Error,array_out_of_bounds,Master_Generator
+"if (id > 100); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+whle(width < 12) { width++; },Syntax Error,general_error,Master_Generator
+float id = 60 / 100.0;,No Error,correct_code,Master_Generator
+if(width=0; width<89; width++) { },Syntax Error,if_for_loop_typo,Master_Generator
+const int score = 98; score = 98 + 1;,Semantic Error,general_error,Master_Generator
+const int x = 68; x = 68 + 1;,Semantic Error,general_error,Master_Generator
+"if (id > 63 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+const int y = 49; y = 49 + 1;,Semantic Error,general_error,Master_Generator
+float marks = 27 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (z > 55 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"scanf(""%d"", y);",Syntax Error,scanf_missing_ampersand,Master_Generator
+"if (val = 62) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+const int x = 15; x = 15 + 1;,Semantic Error,general_error,Master_Generator
+"if (x > 94 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (width > 56); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+float id = 32 / 100;,Logical Error,integer_division_trap,Master_Generator
+int data[4]; x = data[15];,Semantic Error,array_out_of_bounds,Master_Generator
+"if (val == 34) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+int count = 43;,No Error,correct_code,Master_Generator
+whle(id < 63) { id++; },Syntax Error,general_error,Master_Generator
+float count = 47 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (count == 39) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+whle(z < 80) { z++; },Syntax Error,general_error,Master_Generator
+float marks = 85 / 100.0;,No Error,correct_code,Master_Generator
+"if (x = 43) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"if (score > 59 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+while(id < 72) { id++; },No Error,correct_code,Master_Generator
+int score = 96;,No Error,correct_code,Master_Generator
+"if (width > 80); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+for(int i=0; i<68; i++) { },No Error,correct_code,Master_Generator
+const int val = 98; val = 98 + 1;,Semantic Error,general_error,Master_Generator
+if (2 < total < 16) { },Logical Error,chained_comparison_error,Master_Generator
+void func() { return 65; },Semantic Error,general_error,Master_Generator
+while(z < 99) { z++; },No Error,correct_code,Master_Generator
+const int score = 75; score = 75 + 1;,Semantic Error,general_error,Master_Generator
+for(int i=0; i<43; i++) { },No Error,correct_code,Master_Generator
+"if (width = 83) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+if (x > 5 && x < 15) { },No Error,correct_code,Master_Generator
+"if (y = 42) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"if (val = 57) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+float avg = val / 2;,Logical Error,integer_division_trap,Master_Generator
+if (marks > 5 && marks < 20) { },No Error,correct_code,Master_Generator
+const int z = 97; z = 97 + 1;,Semantic Error,general_error,Master_Generator
+"if (marks > 8); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int y; y = y + 62;,Semantic Error,general_error,Master_Generator
+"if (marks == 65) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+float count = 99 / 100;,Logical Error,integer_division_trap,Master_Generator
+while(val < 33) { val++; },No Error,correct_code,Master_Generator
+float total = 42 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if(i=0; i<n; i++) { printf(""%d"", i); }",Syntax Error,if_for_loop_typo,Master_Generator
+"if (z > 92 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+const int total = 80; total = 80 + 1;,Semantic Error,general_error,Master_Generator
+"if (id = 20) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+const int count = 82; count = 82 + 1;,Semantic Error,general_error,Master_Generator
+"scanf(""%d"", id);",Syntax Error,scanf_missing_ampersand,Master_Generator
+"if (score = 81) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int z; z = z + 10;,Semantic Error,general_error,Master_Generator
+if (width > 2 && width < 10) { },No Error,correct_code,Master_Generator
+const int id = 77; id = 77 + 1;,Semantic Error,general_error,Master_Generator
+"if (z == 24) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+int arr[3]; arr[13] = 79;,Semantic Error,array_out_of_bounds,Master_Generator
+int data[4]; x = data[13];,Semantic Error,array_out_of_bounds,Master_Generator
+int arr[5]; arr[20] = 88;,Semantic Error,array_out_of_bounds,Master_Generator
+const int total = 11; total = 11 + 1;,Semantic Error,general_error,Master_Generator
+if (0 < id < 100) { return; },Logical Error,chained_comparison_error,Master_Generator
+float avg = x / 2;,Logical Error,integer_division_trap,Master_Generator
+void func() { return 3; },Semantic Error,general_error,Master_Generator
+if(z=0; z<71; z++) { },Syntax Error,if_for_loop_typo,Master_Generator
+for(int i=0; i<23; i++) { },No Error,correct_code,Master_Generator
+return 87,Syntax Error,general_error,Master_Generator
+"if (val > 21 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+float avg = x / 10;,Logical Error,integer_division_trap,Master_Generator
+"if (width == 52) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+while(y < 18) { y++; },No Error,correct_code,Master_Generator
+"if (marks = 43) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+for(int i=0; i<76; i++) { },No Error,correct_code,Master_Generator
+return 32,Syntax Error,general_error,Master_Generator
+const int y = 57; y = 57 + 1;,Semantic Error,general_error,Master_Generator
+float marks = 47 / 100;,Logical Error,integer_division_trap,Master_Generator
+if (4 < marks < 19) { },Logical Error,chained_comparison_error,Master_Generator
+while(y < 13) { y++; },No Error,correct_code,Master_Generator
+"if (count > 26 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+return 76,Syntax Error,general_error,Master_Generator
+"if (x = 98) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int count = 4,Syntax Error,general_error,Master_Generator
+int marks; marks = marks + 88;,Semantic Error,general_error,Master_Generator
+"scanf(""%d"", x); printf(""Val: %d"", x);",Syntax Error,scanf_missing_ampersand,Master_Generator
+float x = 8 / 100.0;,No Error,correct_code,Master_Generator
+while(x < 17) { x++; },No Error,correct_code,Master_Generator
+"if (strcmp(name, ""Data"") == 0) { }",No Error,correct_code,Master_Generator
+"if (z = 92) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int arr[2]; arr[12] = 89;,Semantic Error,array_out_of_bounds,Master_Generator
+"scanf(""%d"", total);",Syntax Error,scanf_missing_ampersand,Master_Generator
+int data[3]; x = data[15];,Semantic Error,array_out_of_bounds,Master_Generator
+float avg = val / n;,Logical Error,integer_division_trap,Master_Generator
+whle(width < 40) { width++; },Syntax Error,general_error,Master_Generator
+float val; val += 22.66;,Semantic Error,general_error,Master_Generator
+int arr[2]; arr[17] = 25;,Semantic Error,array_out_of_bounds,Master_Generator
+for(int i=0; i<56; i++) { },No Error,correct_code,Master_Generator
+void func() { return 87; },Semantic Error,general_error,Master_Generator
+const int z = 80; z = 80 + 1;,Semantic Error,general_error,Master_Generator
+float id; id += 54.24;,Semantic Error,general_error,Master_Generator
+int total = 98,Syntax Error,general_error,Master_Generator
+int x; x = x + 23;,Semantic Error,general_error,Master_Generator
+int score; score = score + 86;,Semantic Error,general_error,Master_Generator
+"if (x > 98); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+if(score=0; score<15; score++) { },Syntax Error,if_for_loop_typo,Master_Generator
+float avg = total / 10;,Logical Error,integer_division_trap,Master_Generator
+"if (count > 70 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+const int x = 75; x = 75 + 1;,Semantic Error,general_error,Master_Generator
+"if (y > 45); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int data[5]; x = data[12];,Semantic Error,array_out_of_bounds,Master_Generator
+while(score < 68) { score++; },No Error,correct_code,Master_Generator
+int arr[5]; arr[15] = 99;,Semantic Error,array_out_of_bounds,Master_Generator
+for(int i=0; i<65; i++) { },No Error,correct_code,Master_Generator
+while(x < 57) { x++; },No Error,correct_code,Master_Generator
+float width = 33 / 100;,Logical Error,integer_division_trap,Master_Generator
+while(count < 19) { count++; },No Error,correct_code,Master_Generator
+"if (count = 68) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+float id; id += 74.31;,Semantic Error,general_error,Master_Generator
+float val = 3 / 100.0;,No Error,correct_code,Master_Generator
+"scanf(""%d"", y); printf(""Val: %d"", y);",Syntax Error,scanf_missing_ampersand,Master_Generator
+for(int i=0; i<96; i++) { },No Error,correct_code,Master_Generator
+if (5 < marks < 14) { },Logical Error,chained_comparison_error,Master_Generator
+if(z=0; z<43; z++) { },Syntax Error,if_for_loop_typo,Master_Generator
+float score; score += 60.56;,Semantic Error,general_error,Master_Generator
+int count; count = count + 31;,Semantic Error,general_error,Master_Generator
+"if (total > 11 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+for(int i=0; i<64; i++) { },No Error,correct_code,Master_Generator
+void func() { return 13; },Semantic Error,general_error,Master_Generator
+void func() { return 21; },Semantic Error,general_error,Master_Generator
+float width = 46 / 100;,Logical Error,integer_division_trap,Master_Generator
+if (count > 4 && count < 12) { },No Error,correct_code,Master_Generator
+int width = 96,Syntax Error,general_error,Master_Generator
+if (0 < count < 100) { return; },Logical Error,chained_comparison_error,Master_Generator
+int count; count = count + 48;,Semantic Error,general_error,Master_Generator
+whle(id < 37) { id++; },Syntax Error,general_error,Master_Generator
+if(z=0; z<41; z++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (total > 95); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+float y; y += 93.15;,Semantic Error,general_error,Master_Generator
+int arr[4]; arr[17] = 71;,Semantic Error,array_out_of_bounds,Master_Generator
+if(x=0; x<33; x++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"scanf(""%d"", total); printf(""Val: %d"", total);",Syntax Error,scanf_missing_ampersand,Master_Generator
+if (5 < x < 13) { },Logical Error,chained_comparison_error,Master_Generator
+for(int i=0; i<24; i++) { },No Error,correct_code,Master_Generator
+"if (count > 46 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (z == 56) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+float score = 67 / 100.0;,No Error,correct_code,Master_Generator
+"if (strcmp(pass, ""Start"") == 0) { }",No Error,correct_code,Master_Generator
+if(width=0; width<88; width++) { },Syntax Error,if_for_loop_typo,Master_Generator
+void func() { return 33; },Semantic Error,general_error,Master_Generator
+"if (count > 44 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (val > 97 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+float count; count += 67.69;,Semantic Error,general_error,Master_Generator
+float marks = 95 / 100;,Logical Error,integer_division_trap,Master_Generator
+float y; y += 67.9;,Semantic Error,general_error,Master_Generator
+"if (val = 56) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+float score; score += 19.26;,Semantic Error,general_error,Master_Generator
+float z; z += 38.72;,Semantic Error,general_error,Master_Generator
+"if (z = 88) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+float val; val += 73.13;,Semantic Error,general_error,Master_Generator
+"if (x = 61) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+if (3 < z < 16) { },Logical Error,chained_comparison_error,Master_Generator
+return 19,Syntax Error,general_error,Master_Generator
+"if (count = 96) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+const int count = 31; count = 31 + 1;,Semantic Error,general_error,Master_Generator
+if (x = 0) { return; },Logical Error,assignment_in_condition,Master_Generator
+"if (width = 60) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+float total = 31 / 100.0;,No Error,correct_code,Master_Generator
+while(count < 87) { count++; },No Error,correct_code,Master_Generator
+int id; id = id + 30;,Semantic Error,general_error,Master_Generator
+float y = 50 / 100.0;,No Error,correct_code,Master_Generator
+"if (width > 82); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (score > 57 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (width > 65); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int data[3]; x = data[10];,Semantic Error,array_out_of_bounds,Master_Generator
+float val = 65 / 100.0;,No Error,correct_code,Master_Generator
+"#include <stdio.h>
+int main() { return 0; }",No Error,correct_code,Master_Generator
+float width = 93 / 100;,Logical Error,integer_division_trap,Master_Generator
+float avg = z / 2;,Logical Error,integer_division_trap,Master_Generator
+int data[5]; x = data[16];,Semantic Error,array_out_of_bounds,Master_Generator
+if (4 < total < 13) { },Logical Error,chained_comparison_error,Master_Generator
+return 49,Syntax Error,general_error,Master_Generator
+int arr[5]; arr[16] = 54;,Semantic Error,array_out_of_bounds,Master_Generator
+int val; val = val + 30;,Semantic Error,general_error,Master_Generator
+const int score = 4; score = 4 + 1;,Semantic Error,general_error,Master_Generator
+"if (count = 34) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+if(total=0; total<44; total++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (id == 76) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"if (x > 11); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+return 72,Syntax Error,general_error,Master_Generator
+"if (marks > 12 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+for(int i=0; i<67; i++) { },No Error,correct_code,Master_Generator
+"if (z == 82) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+float total; total += 2.35;,Semantic Error,general_error,Master_Generator
+float val; val += 82.71;,Semantic Error,general_error,Master_Generator
+if(total=0; total<22; total++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (marks > 3); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int z; z = z + 50;,Semantic Error,general_error,Master_Generator
+return 68,Syntax Error,general_error,Master_Generator
+whle(x < 75) { x++; },Syntax Error,general_error,Master_Generator
+int val; val = val + 61;,Semantic Error,general_error,Master_Generator
+if (5 < width < 12) { },Logical Error,chained_comparison_error,Master_Generator
+"if (z == 51) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"if (z > 65); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+void func() { return 39; },Semantic Error,general_error,Master_Generator
+while(total < 10) { total++; },No Error,correct_code,Master_Generator
+if (id > 2 && id < 16) { },No Error,correct_code,Master_Generator
+whle(y < 19) { y++; },Syntax Error,general_error,Master_Generator
+if (3 < z < 13) { },Logical Error,chained_comparison_error,Master_Generator
+int y; y = y + 11;,Semantic Error,general_error,Master_Generator
+"if (id = 43) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+while(total < 56) { total++; },No Error,correct_code,Master_Generator
+int width = 8;,No Error,correct_code,Master_Generator
+float id = 33 / 100.0;,No Error,correct_code,Master_Generator
+if(score=0; score<73; score++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int arr[2]; arr[17] = 31;,Semantic Error,array_out_of_bounds,Master_Generator
+int total; total = total + 70;,Semantic Error,general_error,Master_Generator
+"if (val == 63) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+if (0 < val < 100) { return; },Logical Error,chained_comparison_error,Master_Generator
+for(int i=0; i<35; i++) { },No Error,correct_code,Master_Generator
+if (x > 4 && x < 17) { },No Error,correct_code,Master_Generator
+if (x > 5 && x < 13) { },No Error,correct_code,Master_Generator
+return 23,Syntax Error,general_error,Master_Generator
+"if (count > 19); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int y; y = y + 17;,Semantic Error,general_error,Master_Generator
+return 47,Syntax Error,general_error,Master_Generator
+"scanf(""%d"", marks);",Syntax Error,scanf_missing_ampersand,Master_Generator
+"if (width > 19); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+if (score > 3 && score < 11) { },No Error,correct_code,Master_Generator
+int score = 5;,No Error,correct_code,Master_Generator
+int id; id = id + 73;,Semantic Error,general_error,Master_Generator
+whle(width < 43) { width++; },Syntax Error,general_error,Master_Generator
+int score = 48,Syntax Error,general_error,Master_Generator
+int y = 37;,No Error,correct_code,Master_Generator
+return 27,Syntax Error,general_error,Master_Generator
+int count = 56;,No Error,correct_code,Master_Generator
+"if (name == ""1234"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+if (4 < marks < 20) { },Logical Error,chained_comparison_error,Master_Generator
+"if (marks > 77 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+if (3 < z < 20) { },Logical Error,chained_comparison_error,Master_Generator
+float avg = count / 2;,Logical Error,integer_division_trap,Master_Generator
+whle(score < 28) { score++; },Syntax Error,general_error,Master_Generator
+float count = 51 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (user == ""Start"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (width > 12 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"prinf(""Value: %d"", x);",Syntax Error,syntax_typo,Master_Generator
+return 40,Syntax Error,general_error,Master_Generator
+const int count = 70; count = 70 + 1;,Semantic Error,general_error,Master_Generator
+if(val=0; val<99; val++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"printf(""Result: %d\n"", z);",No Error,correct_code,Master_Generator
+"if (z == 90) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"if (id = 82) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+if (width > 4 && width < 15) { },No Error,correct_code,Master_Generator
+if (val > 5 && val < 16) { },No Error,correct_code,Master_Generator
+int arr[3]; arr[12] = 30;,Semantic Error,array_out_of_bounds,Master_Generator
+float count; count += 82.93;,Semantic Error,general_error,Master_Generator
+"if (pass == ""Admin"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+int x; x = x + 48;,Semantic Error,general_error,Master_Generator
+if (5 < width < 10) { },Logical Error,chained_comparison_error,Master_Generator
+if (val > 4 && val < 15) { },No Error,correct_code,Master_Generator
+int score; score = score + 11;,Semantic Error,general_error,Master_Generator
+float val; val += 16.57;,Semantic Error,general_error,Master_Generator
+float width = 41 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (x > 40); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+float count; count += 98.05;,Semantic Error,general_error,Master_Generator
+"if (id > 6); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+float z = 96 / 100;,Logical Error,integer_division_trap,Master_Generator
+"while(y < 10) { printf(""%d"", y); }",Logical Error,infinite_loop_trap,Master_Generator
+if(count=0; count<24; count++) { },Syntax Error,if_for_loop_typo,Master_Generator
+if (5 < id < 19) { },Logical Error,chained_comparison_error,Master_Generator
+int id = 60;,No Error,correct_code,Master_Generator
+if(y=0; y<38; y++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (y > 17); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (x > 66); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (score == 4) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+"printf(""Result: %d\n"", val);",No Error,correct_code,Master_Generator
+"if (y = 93) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+int score = 3,Syntax Error,general_error,Master_Generator
+int width = 91;,No Error,correct_code,Master_Generator
+if (4 < id < 17) { },Logical Error,chained_comparison_error,Master_Generator
+return 65,Syntax Error,general_error,Master_Generator
+float total; total += 74.06;,Semantic Error,general_error,Master_Generator
+"if (marks > 26); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+void func() { return 34; },Semantic Error,general_error,Master_Generator
+"if (total > 31); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+if (2 < score < 16) { },Logical Error,chained_comparison_error,Master_Generator
+"if (marks = 23) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+whle(total < 16) { total++; },Syntax Error,general_error,Master_Generator
+"sacnf(""%d"", &id);",Syntax Error,general_error,Master_Generator
+const int x = 10; x = 10 + 1;,Semantic Error,general_error,Master_Generator
+int id; id = id + 8;,Semantic Error,general_error,Master_Generator
+int arr[2]; arr[14] = 84;,Semantic Error,array_out_of_bounds,Master_Generator
+int arr[4]; arr[10] = 3;,Semantic Error,array_out_of_bounds,Master_Generator
+while(count < 70) { count++; },No Error,correct_code,Master_Generator
+voind main() { },Syntax Error,general_error,Master_Generator
+if (val > 5 && val < 10) { },No Error,correct_code,Master_Generator
+return 29,Syntax Error,general_error,Master_Generator
+if (4 < y < 14) { },Logical Error,chained_comparison_error,Master_Generator
+int data[3]; x = data[13];,Semantic Error,array_out_of_bounds,Master_Generator
+"if (input == ""Data"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (marks > 83); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+float avg = id / 2;,Logical Error,integer_division_trap,Master_Generator
+if (2 < count < 12) { },Logical Error,chained_comparison_error,Master_Generator
+float width = 53 / 100.0;,No Error,correct_code,Master_Generator
+"if (marks > 45 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+int y = 50,Syntax Error,general_error,Master_Generator
+for(int i=0; i<93; i++) { },No Error,correct_code,Master_Generator
+float id = 78 / 100;,Logical Error,integer_division_trap,Master_Generator
+void func() { return 70; },Semantic Error,general_error,Master_Generator
+"scanf(""%d"", score); printf(""Val: %d"", score);",Syntax Error,scanf_missing_ampersand,Master_Generator
+int z = 87;,No Error,correct_code,Master_Generator
+"if (id > 77 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+int score = 78;,No Error,correct_code,Master_Generator
+float z = 23 / 100.0;,No Error,correct_code,Master_Generator
+return 56,Syntax Error,general_error,Master_Generator
+"if (x > 57 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+for(int i=0; i<19; i++) { },No Error,correct_code,Master_Generator
+if (count > 3 && count < 20) { },No Error,correct_code,Master_Generator
+"sacnf(""%d"", &score);",Syntax Error,general_error,Master_Generator
+"if (y = 29) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"scanf(""%d"", count); printf(""Val: %d"", count);",Syntax Error,scanf_missing_ampersand,Master_Generator
+int width; width = width + 72;,Semantic Error,general_error,Master_Generator
+if(width=0; width<43; width++) { },Syntax Error,if_for_loop_typo,Master_Generator
+int id = 99,Syntax Error,general_error,Master_Generator
+const int val = 48; val = 48 + 1;,Semantic Error,general_error,Master_Generator
+"scanf(""%d"", &z);",No Error,correct_code,Master_Generator
+int score = 54;,No Error,correct_code,Master_Generator
+int width = 6;,No Error,correct_code,Master_Generator
+int score = 14,Syntax Error,general_error,Master_Generator
+int z = 72,Syntax Error,general_error,Master_Generator
+int score = 87,Syntax Error,general_error,Master_Generator
+void func() { return 81; },Semantic Error,general_error,Master_Generator
+"if (x > 5 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+int marks; marks = marks + 42;,Semantic Error,general_error,Master_Generator
+const int id = 99; id = 99 + 1;,Semantic Error,general_error,Master_Generator
+int x = 7,Syntax Error,general_error,Master_Generator
+"if (y > 72 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+"if (user == ""Data"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+if (4 < y < 10) { },Logical Error,chained_comparison_error,Master_Generator
+if (id > 2 && id < 18) { },No Error,correct_code,Master_Generator
+float total; total += 63.32;,Semantic Error,general_error,Master_Generator
+int y = 24,Syntax Error,general_error,Master_Generator
+"if (input == ""Admin"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+whle(y < 2) { y++; },Syntax Error,general_error,Master_Generator
+"if (count = 75) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+float id = 5 / 100.0;,No Error,correct_code,Master_Generator
+int z = 30;,No Error,correct_code,Master_Generator
+int count; count = count + 43;,Semantic Error,general_error,Master_Generator
+int id; id = id + 39;,Semantic Error,general_error,Master_Generator
+if(x=0; x<78; x++) { },Syntax Error,if_for_loop_typo,Master_Generator
+float x; x += 20.94;,Semantic Error,general_error,Master_Generator
+int width; width = width + 75;,Semantic Error,general_error,Master_Generator
+"while(z < 10) { printf(""%d"", z); }",Logical Error,infinite_loop_trap,Master_Generator
+float z = 10 / 100;,Logical Error,integer_division_trap,Master_Generator
+float total = 2 / 100.0;,No Error,correct_code,Master_Generator
+"while(x < 10) { printf(""%d"", x); }",Logical Error,infinite_loop_trap,Master_Generator
+return 54,Syntax Error,general_error,Master_Generator
+"if (y == 62) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+float x = 44 / 100;,Logical Error,integer_division_trap,Master_Generator
+int arr[4]; arr[18] = 37;,Semantic Error,array_out_of_bounds,Master_Generator
+if(count=0; count<64; count++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (marks > 34 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+float count; count += 19.77;,Semantic Error,general_error,Master_Generator
+float score = 99 / 100.0;,No Error,correct_code,Master_Generator
+"if (x == 33) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+float val = 78 / 100;,Logical Error,integer_division_trap,Master_Generator
+"scanf(""%d"", &score);",No Error,correct_code,Master_Generator
+int width = 36;,No Error,correct_code,Master_Generator
+if(x=0; x<97; x++) { },Syntax Error,if_for_loop_typo,Master_Generator
+if(id=0; id<73; id++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (total == 59) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+const int score = 82; score = 82 + 1;,Semantic Error,general_error,Master_Generator
+float val = 41 / 100;,Logical Error,integer_division_trap,Master_Generator
+whle(width < 100) { width++; },Syntax Error,general_error,Master_Generator
+"if (cmd == ""Start"") { login(); }",Logical Error,if_semicolon_trap,Master_Generator
+int arr[3]; arr[13] = 68;,Semantic Error,array_out_of_bounds,Master_Generator
+if(total=0; total<52; total++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (id > 46 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+float score = 13 / 100;,Logical Error,integer_division_trap,Master_Generator
+for(int i=0; i<86; i++) { },No Error,correct_code,Master_Generator
+const int x = 64; x = 64 + 1;,Semantic Error,general_error,Master_Generator
+"if (z > 98); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+while(z < 33) { z++; },No Error,correct_code,Master_Generator
+return 20,Syntax Error,general_error,Master_Generator
+int y = 30,Syntax Error,general_error,Master_Generator
+return 53,Syntax Error,general_error,Master_Generator
+float total = 62 / 100.0;,No Error,correct_code,Master_Generator
+if (0 < y < 100) { return; },Logical Error,chained_comparison_error,Master_Generator
+"if (z = 42) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+"if (id == 18) { printf(""Equal""); }",No Error,correct_code,Master_Generator
+while(count < 56) { count++; },No Error,correct_code,Master_Generator
+int total; total = total + 69;,Semantic Error,general_error,Master_Generator
+if(z=0; z<30; z++) { },Syntax Error,if_for_loop_typo,Master_Generator
+float marks; marks += 46.94;,Semantic Error,general_error,Master_Generator
+if (id > 5 & id < 10) { },Logical Error,bitwise_operator_error,Master_Generator
+while(val < 54) { val++; },No Error,correct_code,Master_Generator
+float total = 27 / 100.0;,No Error,correct_code,Master_Generator
+"if (count > 20 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+void func() { return 53; },Semantic Error,general_error,Master_Generator
+float avg = z / 10;,Logical Error,integer_division_trap,Master_Generator
+"if (val > 63); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+const int width = 64; width = 64 + 1;,Semantic Error,general_error,Master_Generator
+for(int i=0; i<60; i++) { },No Error,correct_code,Master_Generator
+"scanf(""%d"", &total);",No Error,correct_code,Master_Generator
+"if (val = 5) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+whle(total < 42) { total++; },Syntax Error,general_error,Master_Generator
+float id = 93 / 100;,Logical Error,integer_division_trap,Master_Generator
+whle(score < 17) { score++; },Syntax Error,general_error,Master_Generator
+int id; id = id + 74;,Semantic Error,general_error,Master_Generator
+int z = 29;,No Error,correct_code,Master_Generator
+int x = 11,Syntax Error,general_error,Master_Generator
+"if (id > 42 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+whle(marks < 73) { marks++; },Syntax Error,general_error,Master_Generator
+int total = 75,Syntax Error,general_error,Master_Generator
+int data[5]; x = data[18];,Semantic Error,array_out_of_bounds,Master_Generator
+int arr[5]; arr[16] = 86;,Semantic Error,array_out_of_bounds,Master_Generator
+whle(val < 38) { val++; },Syntax Error,general_error,Master_Generator
+whle(marks < 69) { marks++; },Syntax Error,general_error,Master_Generator
+if (5 < y < 15) { },Logical Error,chained_comparison_error,Master_Generator
+const int val = 47; val = 47 + 1;,Semantic Error,general_error,Master_Generator
+void func() { return 18; },Semantic Error,general_error,Master_Generator
+"if (score > 22 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+int total = 64,Syntax Error,general_error,Master_Generator
+const int val = 100; val = 100 + 1;,Semantic Error,general_error,Master_Generator
+float count; count += 92.62;,Semantic Error,general_error,Master_Generator
+for(int i=0; i<29; i++) { },No Error,correct_code,Master_Generator
+"if (width > 12); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int marks = 46,Syntax Error,general_error,Master_Generator
+int total = 45,Syntax Error,general_error,Master_Generator
+"if (marks > 71); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+"if (strcmp(name, ""1234"") == 0) { }",No Error,correct_code,Master_Generator
+float x = 9 / 100;,Logical Error,integer_division_trap,Master_Generator
+"if (width > 71 { printf(""High""); }",Syntax Error,if_semicolon_trap,Master_Generator
+for(int i=0; i<16; i++) { },No Error,correct_code,Master_Generator
+float marks; marks += 83.79;,Semantic Error,general_error,Master_Generator
+int arr[2]; arr[13] = 51;,Semantic Error,array_out_of_bounds,Master_Generator
+int id = 74,Syntax Error,general_error,Master_Generator
+int score = 60,Syntax Error,general_error,Master_Generator
+"sacnf(""%d"", &y);",Syntax Error,general_error,Master_Generator
+float id; id += 63.18;,Semantic Error,general_error,Master_Generator
+"while(total < 10) { printf(""%d"", total); }",Logical Error,infinite_loop_trap,Master_Generator
+if (x > 4 && x < 12) { },No Error,correct_code,Master_Generator
+if (2 < total < 14) { },Logical Error,chained_comparison_error,Master_Generator
+"if (z = 22) { printf(""Equal""); }",Logical Error,assignment_in_condition,Master_Generator
+const int y = 88; y = 88 + 1;,Semantic Error,general_error,Master_Generator
+if (5 < z < 13) { },Logical Error,chained_comparison_error,Master_Generator
+if(marks=0; marks<93; marks++) { },Syntax Error,if_for_loop_typo,Master_Generator
+"if (total > 83); { printf(""High""); }",Logical Error,if_semicolon_trap,Master_Generator
+int arr[5]; arr[12] = 19;,Semantic Error,array_out_of_bounds,Master_Generator
+int z; z = z + 87;,Semantic Error,general_error,Master_Generator
+if(y=0; y<79; y++) { },Syntax Error,if_for_loop_typo,Master_Generator
+for(int i=0; i<2; i++) { },No Error,correct_code,Master_Generator
+const int y = 67; y = 67 + 1;,Semantic Error,general_error,Master_Generator
+return 100,Syntax Error,general_error,Master_Generator
+for(int i=0; i<45; i++) { },No Error,correct_code,Master_Generator
+int score; score = score + 96;,Semantic Error,general_error,Master_Generator
+int score = 20,Syntax Error,general_error,Master_Generator
+"if (strcmp(pass, ""Admin"") == 0) { }",No Error,correct_code,Master_Generator
+"scanf(""%d"", &val);",No Error,correct_code,Master_Generator
+while(val < 78) { val++; },No Error,correct_code,Master_Generator
+int arr[4]; arr[18] = 24;,Semantic Error,array_out_of_bounds,Master_Generator
+if (5 < id < 14) { },Logical Error,chained_comparison_error,Master_Generator
+const int id = 24; id = 24 + 1;,Semantic Error,general_error,Master_Generator
+int arr[3]; arr[15] = 69;,Semantic Error,array_out_of_bounds,Master_Generator
+float avg = score / 10;,Logical Error,integer_division_trap,Master_Generator
+if (y > 2 && y < 19) { },No Error,correct_code,Master_Generator
+void func() { return 73; },Semantic Error,general_error,Master_Generator
+whle(x < 66) { x++; },Syntax Error,general_error,Master_Generator
