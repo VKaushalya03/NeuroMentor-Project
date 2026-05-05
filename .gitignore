@@ -16,6 +16,7 @@ edlre_final_model/
 results/
 *.bin
 *.safetensors
+*.zip
 
 # Only allow the zip if it is small (<100MB), otherwise ignore it:
 # neuromentor_model.zip
